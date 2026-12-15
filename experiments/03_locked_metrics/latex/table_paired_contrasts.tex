@@ -1,0 +1,57 @@
+% Locked Paired Contrasts Across Four Holm-Bonferroni Families (staging=4, forecasting=13, conversion=18, sequence=10)
+\begin{table*}[t]
+\centering
+\caption{Paired patient-cluster bootstrap and cluster permutation contrasts grouped by the four locked Holm-Bonferroni multiplicity families ($45$ contrasts total)}
+\label{tab:paired_contrasts}
+\begin{tabular}{@{}lllrrrrrr@{}}
+\toprule
+Family ($m$) & Contrast & Metric & $N$ (Subj.) & $\Delta$ [95\% CI] & $p_{\text{perm}}$ & $p_{\text{Holm}}$ & Flag \\
+\midrule
+staging (4) & Staging: CSF (T3 vs T2b) [ABETA non-null] & Macro-F1 & 486 (178) & +0.0135 [-0.0009, +0.0320] & 0.1078 & 0.1545 & -- \\
+staging (4) & Staging: Isolated MRI (T2b+MRI vs T2b) [mri\_obs==1] & Macro-F1 & 1,996 (344) & +0.0201 [+0.0014, +0.0396] & 0.0515 & 0.1545 & CI/p \\
+staging (4) & Staging: Multimodal (T4 vs T2b) [mri\_obs==1] & Macro-F1 & 1,996 (344) & +0.0267 [+0.0080, +0.0460] & 0.0126 & 0.0504 & CI/Holm \\
+staging (4) & Staging: Complete CSF+MRI (T4 vs T2b) [ABETA \& mri\_obs==1] & Macro-F1 & 472 (177) & +0.0220 [+0.0000, +0.0453] & 0.0678 & 0.1545 & -- \\
+forecasting (13) & Forecast 12m MMSE: +MRI vs Base (all valid test anchors) & MAE & 1,135 (266) & -0.0103 [-0.0401, +0.0216] & 0.5438 & 1.0000 & -- \\
+forecasting (13) & Forecast 12m MMSE: +MRI vs Base (mri\_obs==1 anchors only) & MAE & 978 (246) & -0.0136 [-0.0477, +0.0204] & 0.4266 & 1.0000 & -- \\
+forecasting (13) & Forecast 12m MMSE: +Vitals vs Base (all valid test anchors) & MAE & 1,135 (266) & +0.0037 [-0.0171, +0.0246] & 0.7141 & 1.0000 & -- \\
+forecasting (13) & Forecast 12m MMSE: +Vitals vs Base (vitals\_obs==1 anchors only) & MAE & 1,127 (263) & -0.0002 [-0.0195, +0.0207] & 0.9857 & 1.0000 & -- \\
+forecasting (13) & MMSE@6m vs Persistence & delta\_MAE & 755 (225) & -0.0405 [-0.1102, +0.0341] & 0.2745 & 1.0000 & -- \\
+forecasting (13) & CDGLOBAL@6m vs Persistence & delta\_MAE & 748 (225) & +0.0033 [-0.0014, +0.0085] & 0.2063 & 1.0000 & -- \\
+forecasting (13) & TOTSCORE@6m vs Persistence & delta\_MAE & 527 (225) & -0.0872 [-0.2270, +0.0530] & 0.2229 & 1.0000 & -- \\
+forecasting (13) & MMSE@12m vs Persistence & delta\_MAE & 1,135 (266) & -0.1374 [-0.2224, -0.0560] & 0.0016 & 0.0176 & -- \\
+forecasting (13) & CDGLOBAL@12m vs Persistence & delta\_MAE & 1,140 (271) & +0.0014 [-0.0051, +0.0077] & 0.6753 & 1.0000 & -- \\
+forecasting (13) & TOTSCORE@12m vs Persistence & delta\_MAE & 872 (265) & -0.3211 [-0.4862, -0.1794] & 0.0001 & 0.0013 & -- \\
+forecasting (13) & MMSE@24m vs Persistence & delta\_MAE & 880 (223) & -0.1783 [-0.2925, -0.0676] & 0.0033 & 0.0330 & -- \\
+forecasting (13) & CDGLOBAL@24m vs Persistence & delta\_MAE & 887 (233) & -0.0137 [-0.0267, -0.0020] & 0.0284 & 0.2556 & CI/Holm \\
+forecasting (13) & TOTSCORE@24m vs Persistence & delta\_MAE & 664 (220) & -0.5456 [-0.7967, -0.3059] & 0.0001 & 0.0013 & -- \\
+conversion (18) & Primary: AD-only (MCI) @6m vs Stage+MMSE\_LogReg & delta\_AUROC & 527 (134) & +0.0883 [+0.0139, +0.1815] & 0.0164 & 0.0820 & CI/Holm \\
+conversion (18) & Primary: AD-only (MCI) @6m vs Stage\_only\_LogReg & delta\_AUROC & 527 (134) & +0.2826 [+0.1931, +0.3752] & 0.0001 & 0.0018 & -- \\
+conversion (18) & Primary: AD-only (MCI) @12m vs Stage+MMSE\_LogReg & delta\_AUROC & 707 (165) & +0.0966 [+0.0397, +0.1541] & 0.0002 & 0.0020 & -- \\
+conversion (18) & Primary: AD-only (MCI) @12m vs Stage\_only\_LogReg & delta\_AUROC & 707 (165) & +0.3503 [+0.3056, +0.3947] & 0.0001 & 0.0018 & -- \\
+conversion (18) & Primary: AD-only (MCI) @24m vs Stage+MMSE\_LogReg & delta\_AUROC & 523 (130) & +0.0801 [+0.0223, +0.1355] & 0.0048 & 0.0288 & -- \\
+conversion (18) & Primary: AD-only (MCI) @24m vs Stage\_only\_LogReg & delta\_AUROC & 523 (130) & +0.3299 [+0.2752, +0.3852] & 0.0001 & 0.0018 & -- \\
+conversion (18) & Secondary: AD-only (CN+MCI) @6m vs Stage+MMSE\_LogReg & delta\_AUROC & 864 (195) & +0.0571 [+0.0062, +0.1183] & 0.0430 & 0.0860 & CI/Holm \\
+conversion (18) & Secondary: AD-only (CN+MCI) @6m vs Stage\_only\_LogReg & delta\_AUROC & 864 (195) & +0.1579 [+0.0848, +0.2229] & 0.0007 & 0.0056 & -- \\
+conversion (18) & Secondary: AD-only (CN+MCI) @12m vs Stage+MMSE\_LogReg & delta\_AUROC & 1,239 (277) & +0.0511 [+0.0208, +0.0837] & 0.0020 & 0.0140 & -- \\
+conversion (18) & Secondary: AD-only (CN+MCI) @12m vs Stage\_only\_LogReg & delta\_AUROC & 1,239 (277) & +0.1824 [+0.1485, +0.2147] & 0.0001 & 0.0018 & -- \\
+conversion (18) & Secondary: AD-only (CN+MCI) @24m vs Stage+MMSE\_LogReg & delta\_AUROC & 937 (217) & +0.0361 [+0.0045, +0.0649] & 0.0165 & 0.0820 & CI/Holm \\
+conversion (18) & Secondary: AD-only (CN+MCI) @24m vs Stage\_only\_LogReg & delta\_AUROC & 937 (217) & +0.1610 [+0.1229, +0.2004] & 0.0001 & 0.0018 & -- \\
+conversion (18) & Supplementary: Any worsening (CN+MCI) @6m vs Stage+MMSE\_LogReg & delta\_AUROC & 864 (195) & -0.0297 [-0.1083, +0.0490] & 0.4310 & 0.4310 & -- \\
+conversion (18) & Supplementary: Any worsening (CN+MCI) @6m vs Stage\_only\_LogReg & delta\_AUROC & 864 (195) & +0.1590 [+0.0941, +0.2155] & 0.0001 & 0.0018 & -- \\
+conversion (18) & Supplementary: Any worsening (CN+MCI) @12m vs Stage+MMSE\_LogReg & delta\_AUROC & 1,239 (277) & +0.0602 [+0.0101, +0.1124] & 0.0200 & 0.0820 & CI/Holm \\
+conversion (18) & Supplementary: Any worsening (CN+MCI) @12m vs Stage\_only\_LogReg & delta\_AUROC & 1,239 (277) & +0.2022 [+0.1632, +0.2395] & 0.0001 & 0.0018 & -- \\
+conversion (18) & Supplementary: Any worsening (CN+MCI) @24m vs Stage+MMSE\_LogReg & delta\_AUROC & 937 (217) & +0.0821 [+0.0407, +0.1224] & 0.0002 & 0.0020 & -- \\
+conversion (18) & Supplementary: Any worsening (CN+MCI) @24m vs Stage\_only\_LogReg & delta\_AUROC & 937 (217) & +0.1907 [+0.1436, +0.2409] & 0.0001 & 0.0018 & -- \\
+sequence (10) & next\_visit: BinaryMask BiLSTM vs ZeroFill BiLSTM & delta\_Acc\_pct & 2,130 (350) & -0.0500 [-1.1100, +0.9500] & 1.0000 & 1.0000 & -- \\
+sequence (10) & next\_visit: BinaryMask BiLSTM vs Sentinel BiLSTM & delta\_Acc\_pct & 2,130 (350) & +1.1300 [+0.0900, +2.2300] & 0.0467 & 0.1868 & CI/Holm \\
+sequence (10) & next\_visit: CatBoost vs ZeroFill BiLSTM & delta\_Acc\_pct & 2,130 (350) & -0.4700 [-1.6700, +0.7300] & 0.4784 & 0.9569 & -- \\
+sequence (10) & next\_visit: CatBoost vs Sentinel BiLSTM & delta\_Acc\_pct & 2,130 (350) & +0.7000 [-0.5700, +1.8800] & 0.3025 & 0.9074 & -- \\
+sequence (10) & next\_visit: Persistence vs CatBoost & delta\_Acc\_pct & 2,130 (350) & +6.7100 [+4.6400, +9.0900] & 0.0001 & 0.0010 & -- \\
+sequence (10) & current\_visit: BinaryMask BiLSTM vs ZeroFill BiLSTM & delta\_Acc\_pct & 2,130 (350) & +1.5500 [+0.6700, +2.5000] & 0.0010 & 0.0070 & -- \\
+sequence (10) & current\_visit: BinaryMask BiLSTM vs Sentinel BiLSTM & delta\_Acc\_pct & 2,130 (350) & +1.8300 [+0.6500, +2.9900] & 0.0029 & 0.0145 & -- \\
+sequence (10) & current\_visit: CatBoost vs ZeroFill BiLSTM & delta\_Acc\_pct & 2,130 (350) & +1.8300 [+0.8100, +2.9700] & 0.0015 & 0.0090 & -- \\
+sequence (10) & current\_visit: CatBoost vs Sentinel BiLSTM & delta\_Acc\_pct & 2,130 (350) & +2.1100 [+1.0800, +3.1600] & 0.0007 & 0.0056 & -- \\
+sequence (10) & current\_visit: Persistence vs CatBoost & delta\_Acc\_pct & 2,130 (350) & +4.0800 [+2.0900, +6.1400] & 0.0006 & 0.0054 & -- \\
+\bottomrule
+\end{tabular}
+\end{table*}

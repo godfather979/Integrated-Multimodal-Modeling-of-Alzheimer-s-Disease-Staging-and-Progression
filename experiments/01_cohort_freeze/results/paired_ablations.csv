@@ -1,0 +1,9 @@
+contrast,metric,n_visits,n_subjects,base_val,aug_val,delta,ci_lo,ci_hi,p_perm,significant_p05
+Staging: CSF (T3 vs T2b) [ABETA non-null],Macro-F1,486,178,0.8415,0.855,0.0135,-0.0009,0.032,0.10779,False
+Staging: Isolated MRI (T2b+MRI vs T2b) [mri_obs==1],Macro-F1,1996,344,0.7873,0.8074,0.0201,0.0014,0.0396,0.05149,False
+Staging: Multimodal (T4 vs T2b) [mri_obs==1],Macro-F1,1996,344,0.7873,0.814,0.0267,0.008,0.046,0.0126,True
+Staging: Complete CSF+MRI (T4 vs T2b) [ABETA & mri_obs==1],Macro-F1,472,177,0.8382,0.8602,0.022,0.0,0.0453,0.06779,False
+Forecast 12m MMSE: +MRI vs Base (all valid test anchors),MAE,1135,266,1.4652,1.4549,-0.0103,-0.0401,0.0216,0.54385,False
+Forecast 12m MMSE: +MRI vs Base (mri_obs==1 anchors only),MAE,978,246,1.4293,1.4157,-0.0136,-0.0477,0.0204,0.42656,False
+Forecast 12m MMSE: +Vitals vs Base (all valid test anchors),MAE,1135,266,1.4668,1.4706,0.0037,-0.0171,0.0246,0.71413,False
+Forecast 12m MMSE: +Vitals vs Base (vitals_obs==1 anchors only),MAE,1127,263,1.4663,1.4661,-0.0002,-0.0195,0.0207,0.9857,False

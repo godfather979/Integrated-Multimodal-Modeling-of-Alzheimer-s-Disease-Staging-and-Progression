@@ -1,0 +1,6 @@
+bug,column_or_tier,raw_n,raw_nonnull_before,raw_nonnull_after,raw_rows_modified,filtered_n,filtered_nonnull_before,filtered_nonnull_after,filtered_rows_modified,note
+1(a)_demog_shadowing,sex,22168,18322,22168,3846,21055,18322,21055,2733,"Coalesced missing sex from PTGENDER_demog (1->0.0 Male, 2->1.0 Female); non-null ADNIMERGE values untouched."
+1(a)_demog_shadowing,education_years,22168,18322,22168,3846,21055,18322,21055,2733,Coalesced missing education_years from PTEDUCAT_demog; non-null ADNIMERGE values untouched.
+1(b)_mri_icv_norm,whole_brain_norm,22168,14606,14606,2524,21055,13634,13634,2524,Converted adnimerge WholeBrain (mm^3) -> WholeBrain/ICV ratio matching adsp_phc scale; max_after=1.1552
+1(b)_mri_icv_norm,hippo_combined_norm (mri_obs==1),22168,12082,14363,2281,21055,11110,13391,2281,Computed Hippocampus/ICV for mri_obs==1 adnimerge fallback rows; unrecoverable (Hippocampus NaN) raw=340.
+1(c)_tier_col_map,FEATURE_TIERS[T4 & T2b_MRI] (10 cols),22168,0,12082,12082,21055,0,11110,11110,"Mapped 10 mismatched MRI names (e.g. lh_entorhinal_thickness -> lh_entorhinal_thickness_combat, lh_amygdala_norm -> Left.Amygdala_norm, lh_midtemporal_thickness -> lh_middletemporal_thickness_combat); 31/31 T4 cols now active."

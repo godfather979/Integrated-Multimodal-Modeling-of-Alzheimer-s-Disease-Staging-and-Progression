@@ -1,0 +1,20 @@
+feature_or_join,raw_source,n_checked,n_disagreements,pct_disagree,finding
+apoe4_count (corrected),APOERES_fixed_simple + 30Dec + ADNIMERGE,1470,0,0.0,Exact match after '_' parsing fix
+sex,All_Subjects_PTDEMOG_30Dec2025.csv,1470,243,16.531,value_mismatch_both_nonnull=0; parquet_NaN_despite_PTDEMOG=243 (data_build suffix shadowing)
+education_years,All_Subjects_PTDEMOG_30Dec2025.csv,1470,243,16.531,value_mismatch_both_nonnull=0; parquet_NaN_despite_PTDEMOG=243 (data_build suffix shadowing)
+entry_age,shortened_result-val.csv (exact key),1470,0,0.0,Exact key comparison (bl-sc gap fills excluded)
+DIAGNOSIS,shortened_result-val.csv (exact key),1470,0,0.0,Exact key comparison (bl-sc gap fills excluded)
+MMSCORE,shortened_result-val.csv (exact key),812,0,0.0,Exact key comparison (bl-sc gap fills excluded)
+CDGLOBAL,shortened_result-val.csv (exact key),835,0,0.0,Exact key comparison (bl-sc gap fills excluded)
+TOTSCORE,shortened_result-val.csv (exact key),802,0,0.0,Exact key comparison (bl-sc gap fills excluded)
+CDRSB,All_Subjects_My_Table_30Dec2025.csv,835,0,0.0,"Exact (subject_id, visit) match; non-null fallback from ADNIMERGE logged separately"
+FAQTOTAL,All_Subjects_My_Table_30Dec2025.csv,827,0,0.0,"Exact (subject_id, visit) match; non-null fallback from ADNIMERGE logged separately"
+MOCA,All_Subjects_My_Table_30Dec2025.csv,191,0,0.0,"Exact (subject_id, visit) match; non-null fallback from ADNIMERGE logged separately"
+ABETA (censored strip),ADNIMERGE_13Aug2025.csv,163,0,0.0,Stripped < / > boundary parsed consistently; censored flag recorded separately
+TAU (censored strip),ADNIMERGE_13Aug2025.csv,164,0,0.0,Stripped < / > boundary parsed consistently; censored flag recorded separately
+PTAU (censored strip),ADNIMERGE_13Aug2025.csv,163,0,0.0,Stripped < / > boundary parsed consistently; censored flag recorded separately
+MRI backward join (ADSP lag & <=180d),ADSP_PHC_T1_FS_15Aug2025.csv,834,0,0.0,"neg_gap=0, over_180d=0 (no future MRI leakage)"
+whole_brain_norm (UNIT BUG CHECK),ADSP ratio (~0.7) + ADNIMERGE WholeBrain (mm^3),1003,169,16.849,BUG CONFIRMED: 169/1003 sample rows (from mri_source='adnimerge') store unnormalized mm^3 (~1e6) in whole_brain_norm instead of ICV ratio (~0.7)
+hippo_combined_norm when mri_obs==1,ADSP vs ADNIMERGE fallback,1011,177,17.507,177/1011 mri_obs==1 rows come from adnimerge fallback with NaN hippo_combined_norm (ADNIMERGE mapped only to unnormalized hippo_combined)
+FEATURE_TIERS[T4] column alignment,unified_visits vs constants.FEATURE_TIERS,31,10,32.258,"10/31 T4 features absent by exact name (always NaN in T4): ['lh_entorhinal_thickness', 'rh_entorhinal_thickness', 'lh_amygdala_norm', 'rh_amygdala_norm', 'lh_midtemporal_thickness']..."
+Vitals backward join (no future leak + range),All_Subjects_VITALS_30Dec2025.csv,1460,0,0.0,"future_vitals=0, out_of_range_bmi=0, out_of_range_bp=0; note: backward join has no max-lag cap beyond exam_date"

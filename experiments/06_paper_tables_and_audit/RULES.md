@@ -1,0 +1,12 @@
+# Pre-Specified Rules — `E00f_final` (Locked Before Execution)
+
+1. **Scope — Three Known Data Bug Fixes Only (Built on Fixed-APOE Parquet):**
+   - Start strictly from `experiments/E00e_retrain/data/unified_visits_corrected.parquet` (`apoe4_count` already fixed) and repair **only** the three bugs identified in the E00e 200-participant integrity audit:
+     a. **`sex` and `education_years` (`_demog` suffix shadowing):** Coalesce missing `sex` from `PTGENDER_demog` (`1 -> 0.0`, `2 -> 1.0`) and missing `education_years` from `PTEDUCAT_demog`, preserving all non-null existing values.
+     b. **`whole_brain_norm` & `hippo_combined_norm` unit/missingness consistency:** Recompute `whole_brain_norm = WholeBrain / ICV` (where `ICV > 0`) on `mri_source == "adnimerge"` rows (replacing raw unnormalized `~1e6 mm^3` values with the consistent ICV-normalized fraction scale matching `adsp_phc`), and fill `hippo_combined_norm = Hippocampus / ICV` for `mri_obs == 1` rows where `hippo_combined_norm` is `NaN` and `Hippocampus` & `ICV > 0` are present; update `whole_brain_norm_obs` and `hippo_combined_norm_obs` flags accordingly.
+     c. **`FEATURE_TIERS['T4']` (and `T2b_MRI`) column alignment:** Map the 10 mismatched regional MRI names to their exact existing columns in the parquet (`lh_entorhinal_thickness_combat`, `rh_entorhinal_thickness_combat`, `Left.Amygdala_norm`, `Right.Amygdala_norm`, `lh_middletemporal_thickness_combat`, `rh_middletemporal_thickness_combat`, `lh_fusiform_thickness_combat`, `rh_fusiform_thickness_combat`, `lh_precuneus_thickness_combat`, `rh_precuneus_thickness_combat`). Tier counts: `T1=4`, `T1b=5`, `T2a=7`, `T2b=10`, `T3=15`, `T2b_MRI=26`, `T4=31`.
+2. **Isolation & Unchanged Design:**
+   - Do not modify `server/`, `paper/`, `master_latex/`, `combined_papers_staging/`, `E00e_retrain/`, or `unified_visits.parquet`.
+   - Write repaired data strictly to `experiments/E00f_final/data/unified_visits_final.parquet` (+ `.sha256`), and retrained models to `experiments/_private/e00f_weights/`.
+   - Identical subject splits (`splits.json` / `_private/split_manifest.csv`), `seed=42`, hyperparameters, endpoints, `val`-only temperature scaling/early stopping, `B=1000`, `P=10000`, and 4 Holm families (`staging` `m=6`, `forecasting` `m=13`, `conversion` `m=18`, `sequence` `m=10`).
+3. **Internal Comparison:** Compare `E00f` vs `E00e` internally across all 24 headline metrics, flagging any change exceeding the `E00e` 95% CI width.

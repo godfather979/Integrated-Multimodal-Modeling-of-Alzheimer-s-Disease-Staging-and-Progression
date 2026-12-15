@@ -1,0 +1,6 @@
+repaired_column,raw_source,n_checked,n_disagreements,pct_disagree,finding
+sex (after coalesce),All_Subjects_PTDEMOG_30Dec2025.csv + ADNIMERGE,1470,0,0.0,parquet_NaN_despite_PTDEMOG=0; PTDEMOG_vs_ADNIMERGE_nonnull_diff=0 (ADNIMERGE retained where originally present)
+education_years (after coalesce),All_Subjects_PTDEMOG_30Dec2025.csv + ADNIMERGE,1470,0,0.0,"parquet_NaN_despite_PTDEMOG=0, nonnull_diff=0"
+whole_brain_norm (after ICV norm),ADSP ratio + ADNIMERGE WholeBrain/ICV,1003,0,0.0,"unnormalized_gt10=0, adnimerge_ratio_diff=0, adnimerge_rows=169"
+hippo_combined_norm (mri_obs==1),ADSP + ADNIMERGE Hippocampus/ICV,1011,0,0.0,"recoverable_nan_left=0, adnimerge_ratio_diff=0, truly_unrecoverable_missing_Hippocampus=12"
+10 mapped T4 MRI columns vs raw ADSP,ADSP_PHC_T1_FS_15Aug2025.csv,8340,0,0.0,All 10 mapped T4 columns match raw ADSP values / ICV ratios identically (0/31 missing in T4)

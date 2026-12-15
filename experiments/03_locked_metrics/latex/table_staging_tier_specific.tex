@@ -1,0 +1,18 @@
+% Locked Tier-Specific Cross-Sectional Staging (ADNI Test: N=3,022 visits, 456 subjects)
+\begin{table*}[t]
+\centering
+\caption{Cross-sectional clinical staging performance across information tiers on held-out ADNI test visits ($N=3{,}022$ visits, $456$ subjects) using dedicated tier-specific CatBoost models with validation-fitted temperature scaling ($T$), compared with unified-model masking}
+\label{tab:staging_tier_specific}
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+Tier & Feats & $T_{\text{val}}$ & Acc. & Bal. Acc. & Macro-F1 [95\% CI] & Rec. (CN/MCI/AD) & ECE & Unified F1 (ECE) \\
+\midrule
+T1 & 4 & 0.6990 & 0.4120 & 0.3936 & 0.3765 [0.3325, 0.4203] & 0.223/0.639/0.319 & 0.0228 & 0.1889 (0.0999) \\
+T1b & 5 & 0.9620 & 0.5678 & 0.5844 & 0.5692 [0.5354, 0.6039] & 0.441/0.641/0.671 & 0.0265 & 0.1889 (0.2851) \\
+T2a & 7 & 0.5626 & 0.7634 & 0.7471 & 0.7484 [0.7265, 0.7713] & 0.844/0.732/0.664 & 0.0231 & 0.7496 (0.0280) \\
+T2b & 10 & 1.0268 & 0.7776 & 0.7704 & 0.7660 [0.7451, 0.7881] & 0.809/0.768/0.734 & 0.0101 & 0.7563 (0.0206) \\
+T3 & 15 & 0.9908 & 0.7809 & 0.7749 & 0.7704 [0.7502, 0.7933] & 0.813/0.768/0.744 & 0.0183 & 0.7549 (0.0191) \\
+T4 & 31 & 0.8554 & 0.7836 & 0.7708 & 0.7725 [0.7526, 0.7930] & 0.838/0.768/0.707 & 0.0192 & 0.7725 (0.0192) \\
+\bottomrule
+\end{tabular}
+\end{table*}

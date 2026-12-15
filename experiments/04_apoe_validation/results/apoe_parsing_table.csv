@@ -1,0 +1,14 @@
+raw_genotype,in_fixed_simple_rows,in_30Dec2025_rows,in_filtered_21055_consultations,buggy_parsed_count,true_e4_allele_count,disagrees
+'2/2',0,11,2,0,0,False
+'2/3',0,239,40,0,0,False
+'2/4',0,81,18,1,1,False
+'2_2',10,0,46,0,0,False
+'2_3',219,0,1611,0,0,False
+'2_4',71,0,436,0,1,True
+'3/3',0,1529,220,0,0,False
+'3/4',0,1096,158,1,1,False
+'3_3',1417,0,9879,0,0,False
+'3_4',1016,0,6592,0,1,True
+'4/4',0,297,44,2,2,False
+'4_4',273,0,1672,0,2,True
+<NaN>,0,0,337,NaN,NaN,False

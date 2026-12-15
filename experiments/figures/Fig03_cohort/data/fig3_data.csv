@@ -1,0 +1,70 @@
+section,panel,group_or_bin,n,metric_1,value_1,value_2,extra
+panel_a_mmse,a,CN,4811,mean_sd_med_q1_q3_wlo_whi,29.0308,1.2241,med=29.00; q1=29.00; q3=30.00; wlo=28.00; whi=30.00; total_dx_n=8425
+panel_b_cdrsb,b,CN,4755,mean_sd_med_q1_q3_wlo_whi,0.138,0.7087,med=0.00; q1=0.00; q3=0.00; wlo=0.00; whi=0.00
+panel_c_age,c,CN,8425,mean_sd_med_q1_q3_wlo_whi,72.1235,6.6537,med=72.05; q1=67.48; q3=76.58; wlo=54.87; whi=90.08
+panel_a_mmse,a,MCI,5734,mean_sd_med_q1_q3_wlo_whi,27.56,2.1819,med=28.00; q1=26.00; q3=29.00; wlo=22.00; whi=30.00; total_dx_n=8363
+panel_b_cdrsb,b,MCI,5334,mean_sd_med_q1_q3_wlo_whi,1.6073,1.454,med=1.50; q1=0.50; q3=2.00; wlo=0.00; whi=4.00
+panel_c_age,c,MCI,8363,mean_sd_med_q1_q3_wlo_whi,72.5743,7.466,med=72.86; q1=67.49; q3=77.94; wlo=54.48; whi=91.45
+panel_a_mmse,a,AD,2882,mean_sd_med_q1_q3_wlo_whi,22.2876,4.5208,med=23.00; q1=20.00; q3=25.00; wlo=13.00; whi=30.00; total_dx_n=4267
+panel_b_cdrsb,b,AD,2795,mean_sd_med_q1_q3_wlo_whi,5.6523,3.425,med=5.00; q1=3.50; q3=7.00; wlo=0.00; whi=12.00
+panel_c_age,c,AD,4267,mean_sd_med_q1_q3_wlo_whi,74.284,7.373,med=74.63; q1=69.75; q3=79.61; wlo=55.08; whi=90.86
+panel_d_apoe4_bl_participant_corrected,d,CN,1127,pct_95ci_cluster_boot,32.65,5.68,"ci=[29.81%, 35.49%]; total_bl_subj=1228; missing_geno=101; legacy_all_cons=23.20%"
+panel_d_apoe4_bl_participant_corrected,d,MCI,1282,pct_95ci_cluster_boot,48.91,5.62,"ci=[46.10%, 51.72%]; total_bl_subj=1360; missing_geno=78; legacy_all_cons=37.67%"
+panel_d_apoe4_bl_participant_corrected,d,AD,421,pct_95ci_cluster_boot,66.75,8.79,"ci=[62.47%, 71.26%]; total_bl_subj=446; missing_geno=25; legacy_all_cons=59.81%"
+panel_e_visits_per_subj_hist,e,visits=1,90,pct_of_participants,2.966,1.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=2,579,pct_of_participants,19.084,2.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=3,308,pct_of_participants,10.152,3.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=4,193,pct_of_participants,6.361,4.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=5,223,pct_of_participants,7.35,5.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=6,302,pct_of_participants,9.954,6.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=7,202,pct_of_participants,6.658,7.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=8,270,pct_of_participants,8.899,8.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=9,177,pct_of_participants,5.834,9.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=10,93,pct_of_participants,3.065,10.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=11,95,pct_of_participants,3.131,11.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=12,78,pct_of_participants,2.571,12.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=13,69,pct_of_participants,2.274,13.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=14,57,pct_of_participants,1.879,14.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=15,46,pct_of_participants,1.516,15.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=16,52,pct_of_participants,1.714,16.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=17,57,pct_of_participants,1.879,17.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=18,39,pct_of_participants,1.285,18.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=19,25,pct_of_participants,0.824,19.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=20,21,pct_of_participants,0.692,20.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=21,18,pct_of_participants,0.593,21.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=22,10,pct_of_participants,0.33,22.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=23,13,pct_of_participants,0.428,23.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=24,9,pct_of_participants,0.297,24.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=25,3,pct_of_participants,0.099,25.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=26,1,pct_of_participants,0.033,26.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=27,3,pct_of_participants,0.099,27.0,median=6.0; mean=6.94; sd=4.99
+panel_e_visits_per_subj_hist,e,visits=28,1,pct_of_participants,0.033,28.0,median=6.0; mean=6.94; sd=4.99
+panel_f_followup_intervals,f,1-3 mo,4479,pct_of_consecutive_intervals,24.87,18009.0,exact_6mo=40.68%; exact_12mo=17.31%
+panel_f_followup_intervals,f,~6 mo (4-8),8147,pct_of_consecutive_intervals,45.24,18009.0,exact_6mo=40.68%; exact_12mo=17.31%
+panel_f_followup_intervals,f,~12 mo (9-12),3771,pct_of_consecutive_intervals,20.94,18009.0,exact_6mo=40.68%; exact_12mo=17.31%
+panel_f_followup_intervals,f,13-24 mo,1149,pct_of_consecutive_intervals,6.38,18009.0,exact_6mo=40.68%; exact_12mo=17.31%
+panel_f_followup_intervals,f,>24 mo,463,pct_of_consecutive_intervals,2.57,18009.0,exact_6mo=40.68%; exact_12mo=17.31%
+verify,audit,N_CN,,expected=8425,8425.0,8425.0,status=PASS; diff=+0.0000; tol=0.0; exact consultation count
+verify,audit,MMSE_mean_CN,,expected=29.0,29.0,29.0308,status=PASS; diff=+0.0308; tol=0.05; raw MMSE column
+verify,audit,MMSE_sd_CN,,expected=1.2,1.2,1.2241,status=PASS; diff=+0.0241; tol=0.05; raw MMSE column
+verify,audit,APOE4_bl_subj_corrected_pct_CN,,expected=23.2%,23.2,32.6531,status=MISMATCH; diff=+9.4531; tol=0.05; corrected APOE baseline participant observed (vs all-cons table)
+verify,audit,APOE4_allcons_pct_CN,,expected=23.2%,23.2,23.2047,status=PASS; diff=+0.0047; tol=0.05; ADNIMERGE APOE4 >= 1 / N_total_DX (NaN in denom)
+verify,audit,N_MCI,,expected=8363,8363.0,8363.0,status=PASS; diff=+0.0000; tol=0.0; exact consultation count
+verify,audit,MMSE_mean_MCI,,expected=27.6,27.6,27.56,status=PASS; diff=-0.0400; tol=0.05; raw MMSE column
+verify,audit,MMSE_sd_MCI,,expected=2.2,2.2,2.1819,status=PASS; diff=-0.0181; tol=0.05; raw MMSE column
+verify,audit,APOE4_bl_subj_corrected_pct_MCI,,expected=37.7%,37.7,48.908,status=MISMATCH; diff=+11.2080; tol=0.05; corrected APOE baseline participant observed (vs all-cons table)
+verify,audit,APOE4_allcons_pct_MCI,,expected=37.7%,37.7,37.6659,status=PASS; diff=-0.0341; tol=0.05; ADNIMERGE APOE4 >= 1 / N_total_DX (NaN in denom)
+verify,audit,N_AD,,expected=4267,4267.0,4267.0,status=PASS; diff=+0.0000; tol=0.0; exact consultation count
+verify,audit,MMSE_mean_AD,,expected=22.3,22.3,22.2876,status=PASS; diff=-0.0124; tol=0.05; raw MMSE column
+verify,audit,MMSE_sd_AD,,expected=4.5,4.5,4.5208,status=PASS; diff=+0.0208; tol=0.05; raw MMSE column
+verify,audit,APOE4_bl_subj_corrected_pct_AD,,expected=59.8%,59.8,66.7458,status=MISMATCH; diff=+6.9458; tol=0.05; corrected APOE baseline participant observed (vs all-cons table)
+verify,audit,APOE4_allcons_pct_AD,,expected=59.8%,59.8,59.8078,status=PASS; diff=+0.0078; tol=0.05; ADNIMERGE APOE4 >= 1 / N_total_DX (NaN in denom)
+verify,audit,Visits_median,,expected=6.0,6.0,6.0,status=PASS; diff=+0.0000; tol=0.05; per participant
+verify,audit,Visits_mean,,expected=6.94,6.94,6.9397,status=PASS; diff=-0.0003; tol=0.01; per participant
+verify,audit,Visits_sd,,expected=4.99,4.99,4.9903,status=PASS; diff=+0.0003; tol=0.01; per participant
+verify,audit,Visits_single_pct,,expected=12.9%,12.9,2.9664,"status=MISMATCH; diff=-9.9336; tol=0.05; vc == 1 across 3,034 subjects"
+verify,audit,Visits_gt10_pct,,expected=18.4%,18.4,19.677,"status=MISMATCH; diff=+1.2770; tol=0.05; vc > 10 across 3,034 subjects"
+verify,audit,Interval_1_3mo_pct,,expected=24.9%,24.9,24.8709,"status=PASS; diff=-0.0291; tol=0.1; 1<=dt<=3 across 18,009 diffs"
+verify,audit,Interval_exact_6mo_pct,,expected=40.7%,40.7,40.6797,status=PASS; diff=-0.0203; tol=0.1; exact dt==6; binned 4-8mo is 45.24%
+verify,audit,Interval_exact_12mo_pct,,expected=17.3%,17.3,17.308,status=PASS; diff=+0.0080; tol=0.1; exact dt==12; binned 9-12mo is 20.94%
+verify,audit,Interval_gt24mo_pct,,expected=11.2%,11.2,2.5709,"status=MISMATCH; diff=-8.6291; tol=0.1; dt > 24 across 18,009 diffs"

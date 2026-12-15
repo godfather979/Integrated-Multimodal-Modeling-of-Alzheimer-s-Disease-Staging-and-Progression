@@ -1,0 +1,7 @@
+cohort_def,horizon_m,n_anchors,n_subjects,n_events,event_rate_pct,n_reversions,auroc,auroc_ci_lo,auroc_ci_hi,pr_auc,brier,bss,ece,baseline_stage_mmse_auroc,baseline_ci_lo,baseline_ci_hi
+exp10_matched_notAD_MMSE_nonnull,6,864,195,46,5.32,15,0.6239,0.5357,0.7087,0.1158,0.05,0.0089,0.0111,0.6536,0.5734,0.7354
+all_notAD_anchors,6,865,195,46,5.32,15,0.6235,0.5357,0.7083,0.1157,0.0499,0.0088,0.0112,,,
+exp10_matched_notAD_MMSE_nonnull,12,1239,277,109,8.8,25,0.7615,0.7031,0.8188,0.3576,0.0692,0.1379,0.0198,0.7013,0.6389,0.7618
+all_notAD_anchors,12,1257,277,110,8.75,27,0.7622,0.7048,0.819,0.3564,0.0689,0.1375,0.0199,,,
+exp10_matched_notAD_MMSE_nonnull,24,937,217,143,15.26,27,0.8111,0.7564,0.8611,0.5112,0.1023,0.2088,0.0221,0.7291,0.668,0.7889
+all_notAD_anchors,24,949,219,144,15.17,30,0.8129,0.762,0.8632,0.5103,0.1019,0.2086,0.0225,,,

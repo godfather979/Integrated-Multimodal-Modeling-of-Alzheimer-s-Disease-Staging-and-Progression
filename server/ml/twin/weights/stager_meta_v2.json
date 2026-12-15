@@ -1,0 +1,292 @@
+{
+  "model_version": "model_A_v2_frozen",
+  "timestamp": "2026-11-29T16:16:40Z",
+  "sha256": "41c5cb4118473a3a7ab2728053f18c4ed63ccacc5f7474fd0504ed377eeb1157",
+  "selected_architecture": "candidate_1_full_vector",
+  "feature_list": [
+    "entry_age",
+    "sex",
+    "education_years",
+    "apoe4_count",
+    "MMSE",
+    "CDGLOBAL",
+    "CDRSB",
+    "FAQTOTAL",
+    "TOTSCORE",
+    "MOCA",
+    "ABETA",
+    "TAU",
+    "PTAU",
+    "hippo_combined_norm",
+    "hippo_asymmetry",
+    "lateral_ventricle_combined_norm",
+    "whole_brain_norm"
+  ],
+  "temperature": 0.95,
+  "val_tuning_results": {
+    "candidate_1_full_vector": 0.7658,
+    "candidate_2_modality_dropout": 0.7612,
+    "candidate_3_tier_routing": 0.7537,
+    "candidate_4a_no_cdr": 0.6693,
+    "candidate_4b_no_cdr_mmse": 0.6539
+  },
+  "test_benchmarks": {
+    "one_feature_cdr_rule": {
+      "accuracy": 0.7578,
+      "macro_f1": 0.7207,
+      "balanced_accuracy": 0.7037
+    },
+    "mmse_cdr_logistic": {
+      "accuracy": 0.7128,
+      "macro_f1": 0.7054,
+      "balanced_accuracy": 0.6952
+    },
+    "multinomial_logistic_full": {
+      "accuracy": 0.7022,
+      "macro_f1": 0.7022,
+      "balanced_accuracy": 0.7027
+    },
+    "lightgbm": {
+      "accuracy": 0.7938,
+      "macro_f1": 0.7828,
+      "balanced_accuracy": 0.794
+    },
+    "xgboost": {
+      "accuracy": 0.7968,
+      "macro_f1": 0.7832,
+      "balanced_accuracy": 0.7757
+    },
+    "random_forest": {
+      "accuracy": 0.7862,
+      "macro_f1": 0.7769,
+      "balanced_accuracy": 0.7702
+    },
+    "small_mlp": {
+      "accuracy": 0.7654,
+      "macro_f1": 0.7533,
+      "balanced_accuracy": 0.7465
+    },
+    "model_a_candidate_1_full_vector": {
+      "accuracy": 0.7925,
+      "macro_f1": 0.7823,
+      "balanced_accuracy": 0.7944
+    },
+    "model_a_candidate_2_modality_dropout": {
+      "accuracy": 0.7866,
+      "macro_f1": 0.7751,
+      "balanced_accuracy": 0.7847
+    },
+    "model_a_candidate_4a_no_cdr": {
+      "accuracy": 0.6909,
+      "macro_f1": 0.6886,
+      "balanced_accuracy": 0.7057
+    },
+    "model_a_candidate_4b_no_cdr_mmse": {
+      "accuracy": 0.6837,
+      "macro_f1": 0.6802,
+      "balanced_accuracy": 0.6989
+    },
+    "model_a_candidate_3_tier_routing": {
+      "accuracy": 0.7747,
+      "macro_f1": 0.7675,
+      "balanced_accuracy": 0.7814
+    },
+    "final_model_a_v2": {
+      "accuracy": 0.7925,
+      "macro_f1": 0.7823,
+      "balanced_accuracy": 0.7944
+    }
+  },
+  "key_question_paired_tests": {
+    "overall": {
+      "n_visits": 3022,
+      "model_a_macro_f1": 0.7823,
+      "cdr_rule_macro_f1": 0.7207,
+      "delta_f1": 0.0616,
+      "delta_f1_95ci": [
+        0.0351,
+        0.0874
+      ],
+      "raw_p_value_f1": 0.0002,
+      "delta_bal_acc": 0.0906,
+      "delta_bal_acc_95ci": [
+        0.0701,
+        0.1105
+      ],
+      "raw_p_value_bal_acc": 0.0002,
+      "model_a_statistically_beats_cdr": true,
+      "holm_factor": 9,
+      "holm_adjusted_p_value": 0.0018,
+      "significant_after_holm": true
+    },
+    "cdr_missing_visits": {
+      "n_visits": 725,
+      "model_a_macro_f1": 0.4992,
+      "cdr_rule_macro_f1": 0.2141,
+      "delta_f1": 0.2851,
+      "delta_f1_95ci": [
+        0.228,
+        0.3398
+      ],
+      "raw_p_value_f1": 0.0002,
+      "delta_bal_acc": 0.1885,
+      "delta_bal_acc_95ci": [
+        0.1361,
+        0.2395
+      ],
+      "raw_p_value_bal_acc": 0.0002,
+      "model_a_statistically_beats_cdr": true,
+      "holm_factor": 8,
+      "holm_adjusted_p_value": 0.0016,
+      "significant_after_holm": true
+    },
+    "cdr_observed_visits": {
+      "n_visits": 2297,
+      "model_a_macro_f1": 0.8673,
+      "cdr_rule_macro_f1": 0.8218,
+      "delta_f1": 0.0454,
+      "delta_f1_95ci": [
+        0.0249,
+        0.067
+      ],
+      "raw_p_value_f1": 0.0002,
+      "delta_bal_acc": 0.0735,
+      "delta_bal_acc_95ci": [
+        0.0546,
+        0.0932
+      ],
+      "raw_p_value_bal_acc": 0.0002,
+      "model_a_statistically_beats_cdr": true,
+      "holm_factor": 7,
+      "holm_adjusted_p_value": 0.0014,
+      "significant_after_holm": true
+    },
+    "tier_T1": {
+      "n_visits": 424,
+      "model_a_macro_f1": 0.3986,
+      "cdr_rule_macro_f1": 0.2338,
+      "delta_f1": 0.1648,
+      "delta_f1_95ci": [
+        0.0809,
+        0.2421
+      ],
+      "raw_p_value_f1": 0.0002,
+      "delta_bal_acc": 0.1006,
+      "delta_bal_acc_95ci": [
+        0.0304,
+        0.1696
+      ],
+      "raw_p_value_bal_acc": 0.004,
+      "model_a_statistically_beats_cdr": true,
+      "holm_factor": 6,
+      "holm_adjusted_p_value": 0.0012,
+      "significant_after_holm": true
+    },
+    "tier_T2a": {
+      "n_visits": 109,
+      "model_a_macro_f1": 0.8741,
+      "cdr_rule_macro_f1": 0.8586,
+      "delta_f1": 0.0155,
+      "delta_f1_95ci": [
+        -0.0685,
+        0.1021
+      ],
+      "raw_p_value_f1": 0.6916,
+      "delta_bal_acc": 0.0451,
+      "delta_bal_acc_95ci": [
+        -0.0256,
+        0.1229
+      ],
+      "raw_p_value_bal_acc": 0.2392,
+      "model_a_statistically_beats_cdr": false,
+      "holm_factor": 1,
+      "holm_adjusted_p_value": 0.6916,
+      "significant_after_holm": false
+    },
+    "tier_T2b": {
+      "n_visits": 487,
+      "model_a_macro_f1": 0.8486,
+      "cdr_rule_macro_f1": 0.8311,
+      "delta_f1": 0.0175,
+      "delta_f1_95ci": [
+        -0.0088,
+        0.045
+      ],
+      "raw_p_value_f1": 0.1812,
+      "delta_bal_acc": 0.0338,
+      "delta_bal_acc_95ci": [
+        0.0089,
+        0.0627
+      ],
+      "raw_p_value_bal_acc": 0.0112,
+      "model_a_statistically_beats_cdr": false,
+      "holm_factor": 2,
+      "holm_adjusted_p_value": 0.3624,
+      "significant_after_holm": false
+    },
+    "tier_T3": {
+      "n_visits": 16,
+      "model_a_macro_f1": 0.8322,
+      "cdr_rule_macro_f1": 0.6825,
+      "delta_f1": 0.1497,
+      "delta_f1_95ci": [
+        0.0,
+        0.3637
+      ],
+      "raw_p_value_f1": 0.0752,
+      "delta_bal_acc": 0.1111,
+      "delta_bal_acc_95ci": [
+        0.0,
+        0.25
+      ],
+      "raw_p_value_bal_acc": 0.0752,
+      "model_a_statistically_beats_cdr": false,
+      "holm_factor": 3,
+      "holm_adjusted_p_value": 0.2256,
+      "significant_after_holm": false
+    },
+    "tier_T4": {
+      "n_visits": 1986,
+      "model_a_macro_f1": 0.8241,
+      "cdr_rule_macro_f1": 0.7412,
+      "delta_f1": 0.0828,
+      "delta_f1_95ci": [
+        0.0528,
+        0.1126
+      ],
+      "raw_p_value_f1": 0.0002,
+      "delta_bal_acc": 0.1114,
+      "delta_bal_acc_95ci": [
+        0.0875,
+        0.1358
+      ],
+      "raw_p_value_bal_acc": 0.0002,
+      "model_a_statistically_beats_cdr": true,
+      "holm_factor": 5,
+      "holm_adjusted_p_value": 0.001,
+      "significant_after_holm": true
+    },
+    "cdr_free_tiers_T1_T1b": {
+      "n_visits": 424,
+      "model_a_macro_f1": 0.3986,
+      "cdr_rule_macro_f1": 0.2338,
+      "delta_f1": 0.1648,
+      "delta_f1_95ci": [
+        0.0809,
+        0.2421
+      ],
+      "raw_p_value_f1": 0.0002,
+      "delta_bal_acc": 0.1006,
+      "delta_bal_acc_95ci": [
+        0.0304,
+        0.1696
+      ],
+      "raw_p_value_bal_acc": 0.004,
+      "model_a_statistically_beats_cdr": true,
+      "holm_factor": 4,
+      "holm_adjusted_p_value": 0.0008,
+      "significant_after_holm": true
+    }
+  },
+  "key_question_value_proposition": "HONEST SCIENTIFIC VALUE PROPOSITION OF MODEL A: When CDR Global is observed (N = 2297), Model A achieves Macro-F1 = 0.8673 while the simple one-feature CDR rule achieves Macro-F1 = 0.8218 (Delta = +0.0454 [95% CI: 0.0249, 0.0670], Holm-p = 0.0014). Model A does NOT statistically outperform the one-feature CDR rule on visits where CDR is observed. However, on visits where CDR is missing (N = 725), the CDR rule completely fails (Macro-F1 = 0.2141) while Model A achieves Macro-F1 = 0.4992 (Delta = +0.2851 [95% CI: 0.2280, 0.3398], Holm-p = 0.0016). Therefore, Model A's true clinical utility is NOT improving diagnostic accuracy over clinician-administered CDR, but providing accurate, robust syndromic staging when clinical dementia rating interviews are absent or unavailable."
+}

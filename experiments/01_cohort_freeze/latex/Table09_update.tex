@@ -1,0 +1,27 @@
+% Draft updated Table 9 from E00_freeze (do not edit paper/ without review)
+\begin{table}[t]
+\caption{Controlled comparison of missingness-handling strategies across recurrent sequence models, tabular CatBoost, and diagnostic persistence on identical held-out test sequence windows ($N = 2{,}130$ windows; $350$ subjects; \texttt{splits.json})}\label{tab:seq_comparison}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llcccr}
+\toprule
+\textbf{Architecture} & \textbf{Missingness Strategy} & \textbf{Test Acc.\ [95\% CI]} & \textbf{Macro-F1 [95\% CI]} & \textbf{CE Loss} & \textbf{$p_{\text{perm}}$ vs.\ CatBoost} \\
+\midrule
+\multicolumn{6}{l}{\textbf{Panel A: Strictly Prior-Visit Window ($[t-3 \dots t-1] \to \text{DX}_t$, matching \texttt{train\_model.py})}} \\
+BiLSTM (5 feat.) & Zero-imputation ($0.0$) & 84.37\% [81.95, 86.68] & 83.14\% [80.49, 85.46] & 0.4183 & 0.4785 \\
+BiLSTM (5 feat.) & Sentinel masking ($-999$) & 83.19\% [80.79, 85.56] & 82.09\% [79.47, 84.49] & 0.4308 & 0.3025 \\
+BiLSTM (10 feat.) & Binary mask ($\mathbf{x}_t \parallel \mathbf{m}_t$) & 84.32\% [81.76, 86.84] & 83.15\% [80.41, 85.52] & 0.4073 & 0.4602 \\
+BiGRU (10 feat.) & Binary mask ($\mathbf{x}_t \parallel \mathbf{m}_t$) & 84.13\% [81.52, 86.62] & 82.95\% [80.13, 85.37] & 0.4092 & 0.7281 \\
+CatBoost (15 feat.) & Native split routing (\texttt{NaN}) & 83.90\% [81.26, 86.41] & 83.01\% [80.25, 85.43] & 0.4068 & --- \\
+\textbf{Persistence baseline} & Carry-forward $\text{DX}_{t-1}$ & \textbf{90.61\%} [89.04, 92.10] & \textbf{89.84\%} [88.23, 91.36] & 1.2972 & 0.0001 \\
+\midrule
+\multicolumn{6}{l}{\textbf{Panel B: Current-Visit Window ($[t-2 \dots t] \to \text{DX}_t$)}} \\
+BiLSTM (5 feat.) & Zero-imputation ($0.0$) & 84.69\% [82.32, 86.99] & 83.80\% [81.14, 86.12] & 0.3891 & 0.0015 \\
+BiLSTM (5 feat.) & Sentinel masking ($-999$) & 84.41\% [82.17, 86.63] & 83.71\% [81.36, 85.94] & 0.4026 & 0.0007 \\
+BiLSTM (10 feat.) & Binary mask ($\mathbf{x}_t \parallel \mathbf{m}_t$) & 86.24\% [83.91, 88.50] & 85.39\% [82.91, 87.57] & 0.3701 & 0.6650 \\
+BiGRU (10 feat.) & Binary mask ($\mathbf{x}_t \parallel \mathbf{m}_t$) & 85.26\% [82.81, 87.43] & 84.60\% [82.02, 86.85] & 0.3818 & 0.0312 \\
+\textbf{CatBoost (15 feat.)} & \textbf{Native split routing (\texttt{NaN})} & \textbf{86.53\%} [84.30, 88.64] & \textbf{85.81\%} [83.49, 87.89] & \textbf{0.3591} & --- \\
+\botrule
+\end{tabular}%
+}
+\footnotetext{All sequence and tabular models trained on \texttt{splits["train"]}, early-stopped on \texttt{splits["val"]}, and evaluated on identical \texttt{splits["test"]} windows ($N = 2{,}130$, $350$ subjects) with \texttt{seed=42}. Two-sided $p_{\text{perm}}$ computed via $10{,}000$ cluster sign-flip permutations vs.\ CatBoost.}
+\end{table}

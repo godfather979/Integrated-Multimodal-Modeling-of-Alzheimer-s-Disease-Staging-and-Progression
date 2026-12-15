@@ -1,0 +1,8 @@
+tier,reported_feature_count,active_non_nan_columns_before,active_non_nan_columns_after,list_changed_from_E00e,mapped_columns
+T1,4,4,4,No,None
+T1b,5,5,5,No,None
+T2a,7,7,7,No,None
+T2b,10,10,10,No,None
+T3,15,15,15,No,None
+T2b_MRI,26,16,26,Yes (10 MRI column names mapped),lh_entorhinal_thickness->lh_entorhinal_thickness_combat; rh_entorhinal_thickness->rh_entorhinal_thickness_combat; lh_amygdala_norm->Left.Amygdala_norm; rh_amygdala_norm->Right.Amygdala_norm; lh_midtemporal_thickness->lh_middletemporal_thickness_combat; rh_midtemporal_thickness->rh_middletemporal_thickness_combat; lh_fusiform_thickness->lh_fusiform_thickness_combat; rh_fusiform_thickness->rh_fusiform_thickness_combat; lh_precuneus_thickness->lh_precuneus_thickness_combat; rh_precuneus_thickness->rh_precuneus_thickness_combat
+T4,31,21,31,Yes (10 MRI column names mapped),lh_entorhinal_thickness->lh_entorhinal_thickness_combat; rh_entorhinal_thickness->rh_entorhinal_thickness_combat; lh_amygdala_norm->Left.Amygdala_norm; rh_amygdala_norm->Right.Amygdala_norm; lh_midtemporal_thickness->lh_middletemporal_thickness_combat; rh_midtemporal_thickness->rh_middletemporal_thickness_combat; lh_fusiform_thickness->lh_fusiform_thickness_combat; rh_fusiform_thickness->rh_fusiform_thickness_combat; lh_precuneus_thickness->lh_precuneus_thickness_combat; rh_precuneus_thickness->rh_precuneus_thickness_combat

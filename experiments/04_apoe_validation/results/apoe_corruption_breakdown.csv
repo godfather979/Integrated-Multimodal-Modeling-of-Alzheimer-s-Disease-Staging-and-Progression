@@ -1,0 +1,8 @@
+strat_type,stratum,raw_visits_total,raw_visits_wrong,filtered_visits_total,filtered_visits_wrong,filtered_visits_wrong_pct,participants_total,participants_wrong,participants_wrong_pct,obs_corr_e4_subj_n,missing_corr_e4_subj_n
+split,ALL,22168,9170,21055,8700,41.32,3034,1166,38.43,2830,204
+split,train,15643,6474,14871,6146,41.33,2123,814,38.34,1992,131
+split,val,3331,1448,3162,1373,43.42,455,186,40.88,422,33
+split,test,3194,1248,3022,1181,39.08,456,166,36.4,416,40
+diagnosis,CN,8800,2532,8425,2424,28.77,1228,327,26.63,1127,101
+diagnosis,MCI,8897,3736,8363,3498,41.83,1360,576,42.35,1282,78
+diagnosis,AD,4471,2902,4267,2778,65.1,446,263,58.97,421,25

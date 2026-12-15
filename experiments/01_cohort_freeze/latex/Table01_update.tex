@@ -1,0 +1,18 @@
+% Draft updated Table 1 from E00_freeze (do not edit paper/ without review)
+\begin{table}[t]
+\caption{Cohort summary and patient-level stratified partition across the Alzheimer's Disease Neuroimaging Initiative (ADNI) longitudinal cohort ($N = 3{,}034$ participants; $22{,}168$ raw clinical visits; $21{,}055$ filtered time-axis consultations)}\label{tab:cohort_splits}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrrrr}
+\toprule
+\textbf{Partition} & \textbf{Subjects ($N$)} & \textbf{Split} & \textbf{Raw Visits} & \textbf{Time-Axis Visits} & \textbf{AD Progressions\footnotemark[1]} & \textbf{Any DX Change\footnotemark[2]} \\
+\midrule
+Training set & 2,123 & 70.0\% & 15,643 & 14,871 & 324 (15.3\%) & 372 (17.5\%) \\
+Validation set & 455 & 15.0\% & 3,331 & 3,162 & 64 (14.1\%) & 80 (17.6\%) \\
+Held-out test set & 456 & 15.0\% & 3,194 & 3,022 & 67 (14.7\%) & 80 (17.5\%) \\
+\midrule
+\textbf{Total cohort} & \textbf{3,034} & \textbf{100.0\%} & \textbf{22,168} & \textbf{21,055} & \textbf{455 (15.0\%)} & \textbf{532 (17.5\%)} \\
+\botrule
+\end{tabular*}
+\footnotetext{Zero participant overlap verified programmatically across all partitions (\texttt{splits.json}).}
+\footnotetext[1]{Non-demented participants at baseline (CN or MCI) progressing to AD dementia during follow-up.}
+\footnotetext[2]{Stratification indicator from \texttt{data\_build.py} (\texttt{DIAGNOSIS.nunique() > 1}), capturing any longitudinal stage transition including reversions.}
+\end{table}

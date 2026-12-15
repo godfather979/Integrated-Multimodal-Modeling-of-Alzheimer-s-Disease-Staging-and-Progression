@@ -1,0 +1,21 @@
+% Draft updated Table 10 from E00_freeze (do not edit paper/ without review)
+\begin{table}[t]
+\caption{Paired statistical evaluations of incremental modality value using $B = 1{,}000$ patient-cluster bootstrap resamples and $P = 10{,}000$ cluster permutation tests}\label{tab:paired_ablations}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrl}
+\toprule
+\textbf{Task \& Contrast} & \textbf{Paired Subset ($N$)} & \textbf{Metric Delta} & \textbf{95\% Cluster CI} & \textbf{$p_{\text{perm}}$} & \textbf{Conclusion} \\
+\midrule
+Staging: CSF (T3 vs.\ T2b) & CSF-observed ($N=486$, $178$ subj.) & $\Delta\text{F1} = +0.0135$ & $[-0.0009, 0.0320]$ & 0.1078 & Null; CI spans zero \\
+Staging: Isolated MRI (T2b+MRI vs.\ T2b) & MRI-observed ($N=1{,}996$, $344$ subj.) & $\Delta\text{F1} = +0.0201$ & $[0.0014, 0.0396]$ & 0.0515 & Borderline gain \\
+Staging: Multimodal (T4 vs.\ T2b) & MRI-observed ($N=1{,}996$, $344$ subj.) & $\Delta\text{F1} = +0.0267$ & $[0.0080, 0.0460]$ & 0.0126 & Significant gain \\
+Staging: Complete (T4 vs.\ T2b) & CSF+MRI ($N=472$, $177$ subj.) & $\Delta\text{F1} = +0.0220$ & $[0.0000, 0.0453]$ & 0.0678 & Marginal / Null \\
+12m MMSE Forecast: +MRI vs.\ Base & All test anchors ($N=1{,}135$, $266$ subj.) & $\Delta\text{MAE} = -0.0103$ & $[-0.0401, 0.0216]$ & 0.5438 & Null ($1.465 \to 1.455$) \\
+12m MMSE Forecast: +MRI vs.\ Base & MRI-observed ($N=978$, $246$ subj.) & $\Delta\text{MAE} = -0.0136$ & $[-0.0477, 0.0204]$ & 0.4266 & Null ($1.429 \to 1.416$) \\
+12m MMSE Forecast: +Vitals vs.\ Base & All test anchors ($N=1{,}135$, $266$ subj.) & $\Delta\text{MAE} = +0.0037$ & $[-0.0171, 0.0246]$ & 0.7141 & Null ($1.467 \to 1.471$) \\
+12m MMSE Forecast: +Vitals vs.\ Base & Vitals-obs.\ ($N=1{,}127$, $263$ subj.) & $\Delta\text{MAE} = -0.0002$ & $[-0.0195, 0.0207]$ & 0.9857 & Null ($1.466 \to 1.466$) \\
+\botrule
+\end{tabular}%
+}
+\footnotetext{Two-sided $p_{\text{perm}}$ computed via $10{,}000$ cluster-level label-swap permutations (staging Macro-F1) or cluster sign-flip permutations (forecast MAE).}
+\end{table}

@@ -1,0 +1,26 @@
+# Shared configuration for NetMAHIB experiments (E00+)
+seed: 42
+n_bootstrap: 1000
+n_permutations: 10000
+split_ratios:
+  train: 0.70
+  val: 0.15
+  test: 0.15
+
+paths:
+  repo_root: "../.."
+  paper_dir: "../../paper"
+  parquet_v1: "../../data/derived/unified_visits.parquet"
+  parquet_v2: "../../data/derived/unified_visits_v2.parquet"
+  splits_json: "../../data/splits.json"
+  adni_merge_csv: "../../data/tabular/ADNIMERGE_13Aug2025.csv"
+  vitals_csv: "../../data/tabular/All_Subjects_VITALS_30Dec2025.csv"
+  shortened_val_csv: "../../data/tabular/shortened_result-val.csv"
+  weights_dir: "../../server/ml/twin/weights"
+  split_manifest_private: "../cached_predictions/split_manifest.csv"
+  data_hashes_file: "../common/data_hashes.txt"
+
+horizons_months: [6, 12, 24]
+horizon_tolerance_months: 3.0
+mri_join_tolerance_days: 180
+n_ece_bins: 10

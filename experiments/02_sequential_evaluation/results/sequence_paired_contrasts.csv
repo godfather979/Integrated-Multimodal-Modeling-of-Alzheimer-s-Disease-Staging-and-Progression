@@ -1,0 +1,11 @@
+window_task,contrast,n_windows,n_subjects,acc_a_pct,acc_b_pct,delta_acc_pct,ci_lo_pct,ci_hi_pct,p_perm,ci_vs_p_disagree,holm_p,holm_sig_p05
+next_visit,BinaryMask BiLSTM vs ZeroFill BiLSTM,2130,350,84.37,84.32,-0.05,-1.11,0.95,1.0,False,1.0,False
+next_visit,BinaryMask BiLSTM vs Sentinel BiLSTM,2130,350,83.19,84.32,1.13,0.09,2.23,0.0467,False,0.1868,False
+next_visit,CatBoost vs ZeroFill BiLSTM,2130,350,84.37,83.9,-0.47,-1.67,0.73,0.47845,False,0.9569,False
+next_visit,CatBoost vs Sentinel BiLSTM,2130,350,83.19,83.9,0.7,-0.57,1.88,0.30247,False,0.90741,False
+next_visit,Persistence vs CatBoost,2130,350,83.9,90.61,6.71,4.64,9.09,0.0001,False,0.0005,True
+current_visit,BinaryMask BiLSTM vs ZeroFill BiLSTM,2130,350,84.69,86.24,1.55,0.67,2.5,0.001,False,0.003,True
+current_visit,BinaryMask BiLSTM vs Sentinel BiLSTM,2130,350,84.41,86.24,1.83,0.65,2.99,0.0029,False,0.003,True
+current_visit,CatBoost vs ZeroFill BiLSTM,2130,350,84.69,86.53,1.83,0.81,2.97,0.0015,False,0.003,True
+current_visit,CatBoost vs Sentinel BiLSTM,2130,350,84.41,86.53,2.11,1.08,3.16,0.0007,False,0.003,True
+current_visit,Persistence vs CatBoost,2130,350,86.53,90.61,4.08,2.09,6.14,0.0006,False,0.003,True

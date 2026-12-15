@@ -1,0 +1,13 @@
+window_task,model,n_windows,n_subjects,n_correct,accuracy_pct,acc_ci_lo_pct,acc_ci_hi_pct,macro_f1_pct,f1_ci_lo_pct,f1_ci_hi_pct,cross_entropy_loss,p_perm_acc_vs_catboost
+next_visit,BiLSTM_ZeroFill,2130,350,1797,84.37,81.95,86.68,83.14,80.49,85.46,0.4183,0.47845
+next_visit,BiLSTM_SentinelMask_neg999,2130,350,1772,83.19,80.79,85.56,82.09,79.47,84.49,0.4308,0.30247
+next_visit,BiLSTM_BinaryMask,2130,350,1796,84.32,81.76,86.84,83.15,80.41,85.52,0.4073,0.46015
+next_visit,GRU_BinaryMask,2130,350,1792,84.13,81.52,86.62,82.95,80.13,85.37,0.4092,0.72813
+next_visit,CatBoost_NativeNaN,2130,350,1787,83.9,81.26,86.41,83.01,80.25,85.43,0.4068,1.0
+next_visit,Persistence_prev_DX,2130,350,1930,90.61,89.04,92.1,89.84,88.23,91.36,1.2972,0.0001
+current_visit,BiLSTM_ZeroFill,2130,350,1804,84.69,82.32,86.99,83.8,81.14,86.12,0.3891,0.0015
+current_visit,BiLSTM_SentinelMask_neg999,2130,350,1798,84.41,82.17,86.63,83.71,81.36,85.94,0.4026,0.0007
+current_visit,BiLSTM_BinaryMask,2130,350,1837,86.24,83.91,88.5,85.39,82.91,87.57,0.3701,0.66503
+current_visit,GRU_BinaryMask,2130,350,1816,85.26,82.81,87.43,84.6,82.02,86.85,0.3818,0.0312
+current_visit,CatBoost_NativeNaN,2130,350,1843,86.53,84.3,88.64,85.81,83.49,87.89,0.3591,1.0
+current_visit,Persistence_prev_DX,2130,350,1930,90.61,89.04,92.1,89.84,88.23,91.36,1.2972,0.0006

@@ -1,0 +1,48 @@
+family,family_size_m,contrast,metric,n_units,n_subjects,delta,ci_lo,ci_hi,p_perm,holm_p,ci_sig_p05,perm_sig_p05,holm_sig_p05,disagree_ci_vs_perm,disagree_ci_vs_holm
+staging,6,Staging: CSF (T3 vs T2b) [ABETA non-null],Macro-F1,486,178,0.014,-0.0014,0.0314,0.09149,0.18298,False,False,False,False,False
+staging,6,Staging: Isolated MRI (T2b+MRI vs T2b) [mri_obs==1],Macro-F1,1996,344,0.0302,0.0113,0.0506,0.0035,0.0175,True,True,True,False,False
+staging,6,Staging: Multimodal (T4 vs T2b) [mri_obs==1],Macro-F1,1996,344,0.0317,0.0122,0.0522,0.0026,0.0156,True,True,True,False,False
+staging,6,Staging: Complete CSF+MRI (T4 vs T2b) [ABETA & mri_obs==1],Macro-F1,472,177,0.0347,0.0067,0.0642,0.0184,0.05519,True,True,False,False,True
+staging,6,Staging: APOE in T1 (T1 vs T1_noAPOE),Macro-F1,3022,456,0.0598,0.0129,0.1008,0.0102,0.0408,True,True,True,False,False
+staging,6,Staging: APOE in T2b (T2b vs T2b_noAPOE),Macro-F1,3022,456,0.0005,-0.0184,0.0183,0.9561,0.9561,False,False,False,False,False
+forecasting,13,Forecast 12m MMSE: +MRI vs Base (all valid test anchors),MAE,1135,266,-0.0217,-0.0527,0.0097,0.19498,0.9749,False,False,False,False,False
+forecasting,13,Forecast 12m MMSE: +MRI vs Base (mri_obs==1 anchors only),MAE,978,246,-0.0233,-0.0562,0.0152,0.23038,0.9749,False,False,False,False,False
+forecasting,13,Forecast 12m MMSE: +Vitals vs Base (all valid test anchors),MAE,1135,266,0.0051,-0.0163,0.0262,0.64664,1.0,False,False,False,False,False
+forecasting,13,Forecast 12m MMSE: +Vitals vs Base (vitals_obs==1 anchors only),MAE,1127,263,0.0049,-0.015,0.0263,0.64784,1.0,False,False,False,False,False
+forecasting,13,MMSE@6m vs Persistence,delta_MAE,755,225,-0.0706,-0.1368,-0.0008,0.0498,0.3984,True,True,False,False,True
+forecasting,13,CDGLOBAL@6m vs Persistence,delta_MAE,748,225,0.0054,0.0001,0.0111,0.05659,0.3984,True,False,False,True,True
+forecasting,13,TOTSCORE@6m vs Persistence,delta_MAE,527,225,-0.14,-0.272,0.0031,0.05459,0.3984,False,False,False,False,False
+forecasting,13,MMSE@12m vs Persistence,delta_MAE,1135,266,-0.1324,-0.2184,-0.0483,0.0019,0.0209,True,True,True,False,False
+forecasting,13,CDGLOBAL@12m vs Persistence,delta_MAE,1140,271,0.0021,-0.0048,0.0085,0.54195,1.0,False,False,False,False,False
+forecasting,13,TOTSCORE@12m vs Persistence,delta_MAE,872,265,-0.2778,-0.426,-0.1397,0.0001,0.0013,True,True,True,False,False
+forecasting,13,MMSE@24m vs Persistence,delta_MAE,880,223,-0.1826,-0.3039,-0.0645,0.0035,0.035,True,True,True,False,False
+forecasting,13,CDGLOBAL@24m vs Persistence,delta_MAE,887,233,-0.013,-0.0252,-0.0008,0.0377,0.3393,True,True,False,False,True
+forecasting,13,TOTSCORE@24m vs Persistence,delta_MAE,664,220,-0.5366,-0.7783,-0.3015,0.0001,0.0013,True,True,True,False,False
+conversion,18,Primary: AD-only (MCI) @6m vs Stage+MMSE_LogReg,delta_AUROC,527,134,0.0961,0.0063,0.1989,0.0306,0.0918,True,True,False,False,True
+conversion,18,Primary: AD-only (MCI) @6m vs Stage_only_LogReg,delta_AUROC,527,134,0.2904,0.2074,0.3797,0.0001,0.0018,True,True,True,False,False
+conversion,18,Primary: AD-only (MCI) @12m vs Stage+MMSE_LogReg,delta_AUROC,707,165,0.1053,0.0464,0.1717,0.0001,0.0018,True,True,True,False,False
+conversion,18,Primary: AD-only (MCI) @12m vs Stage_only_LogReg,delta_AUROC,707,165,0.359,0.3175,0.403,0.0001,0.0018,True,True,True,False,False
+conversion,18,Primary: AD-only (MCI) @24m vs Stage+MMSE_LogReg,delta_AUROC,523,130,0.0898,0.0293,0.1481,0.0019,0.0114,True,True,True,False,False
+conversion,18,Primary: AD-only (MCI) @24m vs Stage_only_LogReg,delta_AUROC,523,130,0.3397,0.2818,0.3922,0.0001,0.0018,True,True,True,False,False
+conversion,18,Secondary: AD-only (CN+MCI) @6m vs Stage+MMSE_LogReg,delta_AUROC,864,195,0.0822,0.0267,0.1461,0.0085,0.034,True,True,True,False,False
+conversion,18,Secondary: AD-only (CN+MCI) @6m vs Stage_only_LogReg,delta_AUROC,864,195,0.1831,0.1226,0.2396,0.0001,0.0018,True,True,True,False,False
+conversion,18,Secondary: AD-only (CN+MCI) @12m vs Stage+MMSE_LogReg,delta_AUROC,1239,277,0.0583,0.0262,0.094,0.0006,0.0042,True,True,True,False,False
+conversion,18,Secondary: AD-only (CN+MCI) @12m vs Stage_only_LogReg,delta_AUROC,1239,277,0.1896,0.1548,0.2209,0.0001,0.0018,True,True,True,False,False
+conversion,18,Secondary: AD-only (CN+MCI) @24m vs Stage+MMSE_LogReg,delta_AUROC,937,217,0.0416,0.0104,0.0697,0.0048,0.024,True,True,True,False,False
+conversion,18,Secondary: AD-only (CN+MCI) @24m vs Stage_only_LogReg,delta_AUROC,937,217,0.1665,0.1281,0.2042,0.0001,0.0018,True,True,True,False,False
+conversion,18,Supplementary: Any worsening (CN+MCI) @6m vs Stage+MMSE_LogReg,delta_AUROC,864,195,-0.0266,-0.1072,0.0585,0.51445,0.51445,False,False,False,False,False
+conversion,18,Supplementary: Any worsening (CN+MCI) @6m vs Stage_only_LogReg,delta_AUROC,864,195,0.1621,0.1051,0.2172,0.0001,0.0018,True,True,True,False,False
+conversion,18,Supplementary: Any worsening (CN+MCI) @12m vs Stage+MMSE_LogReg,delta_AUROC,1239,277,0.0421,-0.0118,0.096,0.13849,0.27698,False,False,False,False,False
+conversion,18,Supplementary: Any worsening (CN+MCI) @12m vs Stage_only_LogReg,delta_AUROC,1239,277,0.184,0.1446,0.2216,0.0001,0.0018,True,True,True,False,False
+conversion,18,Supplementary: Any worsening (CN+MCI) @24m vs Stage+MMSE_LogReg,delta_AUROC,937,217,0.0827,0.0417,0.1243,0.0001,0.0018,True,True,True,False,False
+conversion,18,Supplementary: Any worsening (CN+MCI) @24m vs Stage_only_LogReg,delta_AUROC,937,217,0.1914,0.147,0.2388,0.0001,0.0018,True,True,True,False,False
+sequence,10,[next_visit] BinaryMask BiLSTM vs ZeroFill BiLSTM,delta_Acc_pct,2130,350,-0.05,-1.11,0.95,1.0,1.0,False,False,False,False,False
+sequence,10,[next_visit] BinaryMask BiLSTM vs Sentinel BiLSTM,delta_Acc_pct,2130,350,1.13,0.09,2.23,0.0467,0.1868,True,True,False,False,True
+sequence,10,[next_visit] CatBoost vs ZeroFill BiLSTM,delta_Acc_pct,2130,350,-0.47,-1.67,0.73,0.47845,0.9569,False,False,False,False,False
+sequence,10,[next_visit] CatBoost vs Sentinel BiLSTM,delta_Acc_pct,2130,350,0.7,-0.57,1.88,0.30247,0.90741,False,False,False,False,False
+sequence,10,[next_visit] Persistence vs CatBoost,delta_Acc_pct,2130,350,6.71,4.64,9.09,0.0001,0.001,True,True,True,False,False
+sequence,10,[current_visit] BinaryMask BiLSTM vs ZeroFill BiLSTM,delta_Acc_pct,2130,350,1.55,0.67,2.5,0.001,0.007,True,True,True,False,False
+sequence,10,[current_visit] BinaryMask BiLSTM vs Sentinel BiLSTM,delta_Acc_pct,2130,350,1.83,0.65,2.99,0.0029,0.0145,True,True,True,False,False
+sequence,10,[current_visit] CatBoost vs ZeroFill BiLSTM,delta_Acc_pct,2130,350,1.83,0.81,2.97,0.0015,0.009,True,True,True,False,False
+sequence,10,[current_visit] CatBoost vs Sentinel BiLSTM,delta_Acc_pct,2130,350,2.11,1.08,3.16,0.0007,0.0056,True,True,True,False,False
+sequence,10,[current_visit] Persistence vs CatBoost,delta_Acc_pct,2130,350,4.08,2.09,6.14,0.0006,0.0054,True,True,True,False,False

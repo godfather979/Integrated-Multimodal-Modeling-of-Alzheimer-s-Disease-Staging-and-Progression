@@ -1,0 +1,15 @@
+{
+  "n_rows_filtered": 21055,
+  "n_subjects_filtered": 3034,
+  "theoretical_consecutive_pairs_minus_subjects": 18021,
+  "n_nan_visit_month_in_filtered": 12,
+  "n_distinct_subjects_with_nan_vm": 12,
+  "visit_codes_in_nan_vm": {
+    "nan": 12
+  },
+  "dx_counts_in_nan_vm": {
+    "1": 11,
+    "2": 1
+  },
+  "actual_valid_intervals": 18009
+}

@@ -1,0 +1,22 @@
+horizon_m,dimension,stratum,n_anchors,n_subjects,mae,ci_lo,ci_hi
+6,baseline_stage,CN,201,79,0.8268,0.6884,0.9754
+6,baseline_stage,MCI,379,122,1.3498,1.1935,1.5128
+6,baseline_stage,AD,175,78,2.101,1.8238,2.409
+6,consultation_history,1_visit (0 prior),225,225,1.3661,1.2126,1.5372
+6,consultation_history,2_visits (1 prior),225,225,1.3998,1.2398,1.5775
+6,consultation_history,>=3_visits (>=2 prior),305,205,1.3872,1.2342,1.5399
+6,overall,Overall (matches 4b),755,225,1.3847,1.2613,1.5128
+12,baseline_stage,CN,293,82,0.9535,0.7838,1.1559
+12,baseline_stage,MCI,605,159,1.4342,1.2953,1.5749
+12,baseline_stage,AD,237,96,2.1771,1.9291,2.462
+12,consultation_history,1_visit (0 prior),253,253,1.4048,1.2485,1.5717
+12,consultation_history,2_visits (1 prior),253,253,1.6317,1.4537,1.8278
+12,consultation_history,>=3_visits (>=2 prior),629,197,1.4226,1.2935,1.5678
+12,overall,Overall (matches 4b),1135,266,1.4652,1.3535,1.5806
+24,baseline_stage,CN,344,100,0.8634,0.7553,1.012
+24,baseline_stage,MCI,408,124,1.6754,1.4863,1.8938
+24,baseline_stage,AD,128,62,3.0668,2.5689,3.6623
+24,consultation_history,1_visit (0 prior),207,207,1.4835,1.2585,1.7102
+24,consultation_history,2_visits (1 prior),207,207,1.6369,1.3984,1.8909
+24,consultation_history,>=3_visits (>=2 prior),466,164,1.5605,1.3767,1.759
+24,overall,Overall (matches 4b),880,223,1.5603,1.4028,1.7252

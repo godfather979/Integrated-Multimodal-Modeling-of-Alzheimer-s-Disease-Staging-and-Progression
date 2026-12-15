@@ -1,0 +1,25 @@
+% Draft updated Table 7 from E00_freeze (do not edit paper/ without review)
+\begin{table}[t]
+\caption{Model~B MMSE forecast error by baseline stage, consultation history depth, and validation-fitted 90\% prediction interval coverage on the held-out test split}\label{tab:forecast_subgroups}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llcccc}
+\toprule
+\textbf{Audit Dimension} & \textbf{Stratum / Instrument} & \textbf{12m $N$ (Subj.)} & \textbf{6 Months} & \textbf{12 Months} & \textbf{24 Months} \\
+\midrule
+Baseline stage & Cognitively Normal (CN) & 293 (82) & 0.8268 [0.6884, 0.9754] & 0.9535 [0.7838, 1.1559] & 0.8634 [0.7553, 1.0120] \\
+(MMSE MAE) & Mild Cognitive Impairment (MCI) & 605 (159) & 1.3498 [1.1935, 1.5128] & 1.4342 [1.2953, 1.5749] & 1.6754 [1.4863, 1.8938] \\
+ & Alzheimer's Disease (AD) & 237 (96) & 2.1010 [1.8238, 2.4090] & 2.1771 [1.9291, 2.4620] & 3.0668 [2.5689, 3.6623] \\
+ & \textbf{Overall (matches Table~\ref{tab:forecast_mae})} & \textbf{1,135 (266)} & \textbf{1.3847 [1.2613, 1.5128]} & \textbf{1.4652 [1.3535, 1.5806]} & \textbf{1.5603 [1.4028, 1.7252]} \\
+\midrule
+Consultation history & 1 visit (0 prior) & 253 (253) & 1.3661 [1.2126, 1.5372] & 1.4048 [1.2485, 1.5717] & 1.4835 [1.2585, 1.7102] \\
+(MMSE MAE) & 2 visits (1 prior) & 253 (253) & 1.3998 [1.2398, 1.5775] & 1.6317 [1.4537, 1.8278] & 1.6369 [1.3984, 1.8909] \\
+ & $\ge 3$ visits ($\ge 2$ prior) & 629 (197) & 1.3872 [1.2342, 1.5399] & 1.4226 [1.2935, 1.5678] & 1.5605 [1.3767, 1.7590] \\
+\midrule
+Asymmetric 90\% empirical & MMSE (0--30) & 1,135 & 90.86\% & 90.48\% & 89.89\% \\
+interval coverage\footnotemark[1] & CDGLOBAL (0--3) & 1,140 & 91.44\% & 90.79\% & 92.56\% \\
+ & ADAS11-Cog (0--70) & 872 & 90.13\% & 90.25\% & 90.21\% \\
+\botrule
+\end{tabular}%
+}
+\footnotetext[1]{Asymmetric 5th--95th residual quantiles fit strictly on validation anchors (MMSE: $[-4.16, +2.63]$, $[-4.29, +2.81]$, $[-4.42, +2.99]$); earlier heuristic symmetric bounds ($\pm 1.2$, $\pm 1.8$, $\pm 2.4$) achieved only $59.47\%$, $70.93\%$, and $78.75\%$ test coverage.}
+\end{table}

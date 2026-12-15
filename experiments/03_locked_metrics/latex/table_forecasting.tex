@@ -1,0 +1,21 @@
+% Locked Multi-Horizon Cognitive Forecasting (ADNI Test, exp10 level regressors)
+\begin{table*}[t]
+\centering
+\caption{Multi-horizon longitudinal forecasting error (MAE) of frozen \texttt{exp10} level CatBoost regressors compared with persistence and linear slope extrapolation on held-out ADNI test anchors, with cluster permutation $p$ and \texttt{forecasting}-family Holm-adjusted $p$ ($m=13$)}
+\label{tab:forecasting}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Target (Horizon) & $N$ (Subj.) & CatBoost MAE [95\% CI] & Pers. MAE & Slope MAE & $\Delta$ vs Pers. & $p_{\text{perm}}$ & $p_{\text{Holm}}$ \\
+\midrule
+MMSE (6m) & 755 (225) & 1.3847 [1.2613, 1.5128] & 1.4252 & 1.7807 & -0.0405 & 0.2745 & 1.0000 \\
+CDR-Global (6m) & 748 (225) & 0.0642 [0.0490, 0.0800] & 0.0608 & 0.0803 & +0.0033 & 0.2063 & 1.0000 \\
+ADAS11 (TOTSCORE) (6m) & 527 (225) & 2.8408 [2.6089, 3.0748] & 2.9280 & 3.9725 & -0.0872 & 0.2229 & 1.0000 \\
+MMSE (12m) & 1,135 (266) & 1.4652 [1.3535, 1.5806] & 1.6026 & 2.1077 & -0.1374 & 0.0016 & 0.0176 \\
+CDR-Global (12m) & 1,140 (271) & 0.1133 [0.0972, 0.1297] & 0.1118 & 0.1391 & +0.0014 & 0.6753 & 1.0000 \\
+ADAS11 (TOTSCORE) (12m) & 872 (265) & 2.9025 [2.6908, 3.1494] & 3.2236 & 4.8278 & -0.3211 & 0.0001 & 0.0013 \\
+MMSE (24m) & 880 (223) & 1.5603 [1.4028, 1.7252] & 1.7386 & 2.4077 & -0.1783 & 0.0033 & 0.0330 \\
+CDR-Global (24m) & 887 (233) & 0.1385 [0.1152, 0.1652] & 0.1522 & 0.1875 & -0.0137 & 0.0284 & 0.2556 \\
+ADAS11 (TOTSCORE) (24m) & 664 (220) & 3.1195 [2.8243, 3.4406] & 3.6651 & 6.2532 & -0.5456 & 0.0001 & 0.0013 \\
+\bottomrule
+\end{tabular}
+\end{table*}

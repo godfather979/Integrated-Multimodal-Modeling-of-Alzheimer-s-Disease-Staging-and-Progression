@@ -1,0 +1,11 @@
+task,candidate,split,n_units,n_subjects,metric,value,ci_lo,ci_hi,aux_acc_or_pers,aux_balacc_or_ece
+Staging_T2b,"stager_model (E00 thesis, 31 feat)",VAL_ONLY,3162,455,Macro-F1,0.7586,0.7369,0.7799,0.777,"BalAcc=0.7441, ECE=0.0204"
+Staging_T2b,"stager_model_v2 (HISS v2, 17 feat)",VAL_ONLY,3162,455,Macro-F1,0.7429,0.7216,0.7635,0.7612,"BalAcc=0.7504, ECE=0.0351"
+Staging_T4,"stager_model (E00 thesis, 31 feat)",VAL_ONLY,3162,455,Macro-F1,0.7638,0.7444,0.7836,0.7758,"BalAcc=0.7622, ECE=0.0218"
+Staging_T4,"stager_model_v2 (HISS v2, 17 feat)",VAL_ONLY,3162,455,Macro-F1,0.7652,0.7424,0.7847,0.7802,"BalAcc=0.7755, ECE=0.0229"
+Forecast_MMSE_6m,exp10 level CatBoost (progression_gbm_MMSE),VAL_ONLY,785,248,MAE,1.536,1.3744,1.6963,1.6828,PersMAE=1.6828
+Forecast_MMSE_6m,v2 delta CatBoost (progression_gbm_delta_MMSE),VAL_ONLY,785,248,MAE,1.5169,1.379,1.6514,1.6828,PersMAE=1.6828
+Forecast_MMSE_12m,exp10 level CatBoost (progression_gbm_MMSE),VAL_ONLY,1177,283,MAE,1.5492,1.4067,1.699,1.7298,PersMAE=1.7298
+Forecast_MMSE_12m,v2 delta CatBoost (progression_gbm_delta_MMSE),VAL_ONLY,1177,283,MAE,1.5707,1.4417,1.7069,1.7298,PersMAE=1.7298
+Forecast_MMSE_24m,exp10 level CatBoost (progression_gbm_MMSE),VAL_ONLY,918,249,MAE,1.7051,1.51,1.9274,1.9662,PersMAE=1.9662
+Forecast_MMSE_24m,v2 delta CatBoost (progression_gbm_delta_MMSE),VAL_ONLY,918,249,MAE,1.7448,1.5516,1.9546,1.9662,PersMAE=1.9662

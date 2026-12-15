@@ -1,0 +1,4 @@
+dx,n_participants_total,n_participants_observed_geno,n_participants_missing_geno,n_carriers,carrier_pct,ci_lo_pct,ci_hi_pct
+CN,1228,1127,101,368,32.65,29.81,35.49
+MCI,1360,1282,78,627,48.91,46.1,51.72
+AD,446,421,25,281,66.75,62.47,71.26

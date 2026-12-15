@@ -1,0 +1,8 @@
+phase_group,ORIGPROT,subsplit,n_participants,n_raw_rows,n_filtered_consultations
+Confirmation,ADNI2,confirmation,759,7556,6782
+Confirmation,ADNI3,confirmation,681,3396,3396
+Development,ADNI1,dev_train,670,6932,6833
+Development,ADNI1,dev_val,116,1213,1196
+Development,ADNIGO,dev_train,106,1318,1207
+Development,ADNIGO,dev_val,21,217,195
+Excluded_Missing_ORIGPROT,MISSING,Excluded_Missing_ORIGPROT,681,1536,1446

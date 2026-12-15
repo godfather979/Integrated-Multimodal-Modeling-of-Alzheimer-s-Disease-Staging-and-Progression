@@ -1,0 +1,7 @@
+tier,n_features,model_source,val_temperature,n_visits,n_subjects,tier_specific_acc,tier_specific_bal_acc,tier_specific_macro_f1,ci_lo,ci_hi,rec_CN,rec_MCI,rec_AD,tier_specific_ece,cm_CN_CN,cm_CN_MCI,cm_CN_AD,cm_MCI_CN,cm_MCI_MCI,cm_MCI_AD,cm_AD_CN,cm_AD_MCI,cm_AD_AD,unified_masked_acc,unified_masked_macro_f1,unified_masked_ece,delta_f1_specific_minus_unified
+T1,4,reused:stager_T1.cbm,0.699,3022,456,0.412,0.3936,0.3765,0.3325,0.4203,0.2226,0.6395,0.3186,0.0228,266,781,148,165,791,281,52,350,188,0.3954,0.1889,0.0999,0.1876
+T1b,5,reused:stager_T1b.cbm,0.962,3022,456,0.5678,0.5844,0.5692,0.5354,0.6039,0.441,0.6411,0.6712,0.0265,527,558,110,206,793,238,43,151,396,0.3954,0.1889,0.2851,0.3803
+T2a,7,trained:stager_tier_specific_T2a.cbm,0.5626,3022,456,0.7634,0.7471,0.7484,0.7265,0.7713,0.8444,0.7324,0.6644,0.0231,1009,128,58,218,906,113,58,140,392,0.7707,0.7496,0.028,-0.0012
+T2b,10,trained:stager_tier_specific_T2b.cbm,1.0268,3022,456,0.7776,0.7704,0.766,0.7451,0.7881,0.8092,0.768,0.7339,0.0101,967,160,68,148,950,139,41,116,433,0.774,0.7563,0.0206,0.0097
+T3,15,trained:stager_tier_specific_T3.cbm,0.9908,3022,456,0.7809,0.7749,0.7704,0.7502,0.7933,0.8126,0.768,0.7441,0.0183,971,158,66,153,950,134,41,110,439,0.772,0.7549,0.0191,0.0155
+T4,31,trained:stager_tier_specific_T4.cbm,0.8554,3022,456,0.7836,0.7708,0.7725,0.7526,0.793,0.8377,0.768,0.7068,0.0192,1001,151,43,179,950,108,63,110,417,0.7836,0.7725,0.0192,0.0

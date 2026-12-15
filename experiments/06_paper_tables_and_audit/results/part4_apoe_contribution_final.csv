@@ -1,0 +1,3 @@
+tier,contrast,n_visits,n_subjects,without_apoe_f1,with_apoe_f1,delta_macro_f1,ci_lo,ci_hi,p_perm,holm_p_staging_m6
+T1,Staging: APOE in T1 (T1 vs T1_noAPOE),3022,456,0.3746,0.4343,0.0598,0.0129,0.1008,0.0102,0.0408
+T2b,Staging: APOE in T2b (T2b vs T2b_noAPOE),3022,456,0.7617,0.7623,0.0005,-0.0184,0.0183,0.9561,0.9561

@@ -1,0 +1,26 @@
+% Draft updated Table 8 from E00_freeze (do not edit paper/ without review)
+\begin{table}[t]
+\caption{Dementia conversion risk discrimination, Brier skill scores, and empirical risk-quintile stratification on non-demented ADNI baseline anchors}\label{tab:conversion_risk}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+\multicolumn{6}{l}{\textbf{Panel A: Horizon-Specific Conversion Discrimination and Calibration (\texttt{E00\_freeze} exact cohort)}} \\
+\textbf{Horizon} & \textbf{Anchors (Events, Subj.)} & \textbf{CatBoost AUROC [95\% CI]} & \textbf{PR-AUC / Base AUROC} & \textbf{Brier Score (BSS)} & \textbf{ECE} \\
+\midrule
+6 months & 864 (46, 195) & 0.6239 [0.5357, 0.7087] & 0.1158 / 0.6536 & 0.0500 (+0.0089) & 0.0111 \\
+12 months & 1,239 (109, 277) & 0.7615 [0.7031, 0.8188] & 0.3576 / 0.7013 & 0.0692 (+0.1379) & 0.0198 \\
+24 months & 937 (143, 217) & 0.8111 [0.7564, 0.8611] & 0.5112 / 0.7291 & 0.1023 (+0.2088) & 0.0221 \\
+\midrule
+\multicolumn{6}{l}{\textbf{Panel B: Observed Progression Rates Across Empirical Rank Quintiles (Same Cohort: $N=1{,}239$ at 12m; $937$ at 24m)}} \\
+\textbf{Risk Quintile} & \textbf{12m Pred.\ Range} & \textbf{12m Rate ($n/N$)} & \textbf{24m Pred.\ Range} & \textbf{24m Rate ($n/N$)} & \textbf{Risk Stratum} \\
+\midrule
+Quintile 1 (Lowest) & $[0.028, 0.051]$ & 2.42\% (6 / 248) & $[0.013, 0.041]$ & 1.60\% (3 / 188) & Lowest risk \\
+Quintile 2 & $[0.051, 0.057]$ & 5.24\% (13 / 248) & $[0.041, 0.055]$ & 4.28\% (8 / 187) & Low risk \\
+Quintile 3 & $[0.057, 0.070]$ & 2.83\% (7 / 247) & $[0.056, 0.086]$ & 11.23\% (21 / 187) & Moderate risk \\
+Quintile 4 & $[0.070, 0.124]$ & 8.87\% (22 / 248) & $[0.086, 0.213]$ & 16.58\% (31 / 187) & Elevated risk \\
+Quintile 5 (Highest) & $[0.125, 0.717]$ & \textbf{24.60\%} (61 / 248) & $[0.215, 0.950]$ & \textbf{42.55\%} (80 / 188) & High risk \\
+\botrule
+\end{tabular}%
+}
+\footnotetext{Base AUROC denotes logistic regression on baseline \texttt{(anchor\_dx, anchor\_MMSE)} fitted strictly on training anchors. Under fixed thesis cutoffs ($\le 0.08$ to $>0.58$), 24-month observed incidence scales from $5.75\%$ ($31/539$) to $62.50\%$ ($35/56$).}
+\end{table}
