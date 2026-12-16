@@ -1,0 +1,7 @@
+definition,role,horizon_m,in_confirmatory_m8,n_anchors,n_events,n_subjects,is_descriptive,event_rate_pct,auroc,ci_lo,ci_hi,pr_auc,brier,bss,ece,stage_mmse_auroc,delta_vs_stage_mmse,p_perm_vs_stage_mmse,holm_p_vs_stage_mmse,stage_only_auroc,delta_vs_stage_only,p_perm_vs_stage_only,holm_p_vs_stage_only
+iii_AD_only_MCI_only,Primary: AD-only (MCI),6,False,1251,74,357,False,5.92,0.752,0.7034,0.7982,0.1629,0.0539,0.0318,0.0247,0.6816,0.0704,0.05839,,0.5,0.252,0.0001,
+ii_AD_only_CN_MCI,Secondary: AD-only (CN+MCI),6,False,2244,81,628,False,3.61,0.8106,0.7607,0.852,0.146,0.0328,0.0577,0.007,0.7879,0.0227,0.21628,,0.6847,0.1259,0.0001,
+iii_AD_only_MCI_only,Primary: AD-only (MCI),12,True,2152,198,538,False,9.2,0.7885,0.7567,0.8191,0.3435,0.0714,0.1449,0.0118,0.7001,0.0884,0.0001,0.0008,0.5,0.2885,0.0001,0.0008
+ii_AD_only_CN_MCI,Secondary: AD-only (CN+MCI),12,False,4172,205,1041,False,4.91,0.8714,0.8505,0.8935,0.3322,0.0385,0.1762,0.0041,0.8305,0.0409,0.0008,,0.7366,0.1347,0.0001,
+iii_AD_only_MCI_only,Primary: AD-only (MCI),24,True,1529,258,446,False,16.87,0.7624,0.7368,0.7883,0.5059,0.1128,0.1956,0.0477,0.7437,0.0186,0.41306,0.41306,0.5,0.2624,0.0001,0.0008
+ii_AD_only_CN_MCI,Secondary: AD-only (CN+MCI),24,False,3092,265,885,False,8.57,0.8714,0.8496,0.8908,0.491,0.0578,0.2617,0.0201,0.8648,0.0066,0.54995,,0.762,0.1094,0.0001,

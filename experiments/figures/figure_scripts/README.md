@@ -1,0 +1,19 @@
+# Figure Scripts Mapping (v2 Submission)
+
+This folder preserves copies of the original Matplotlib generator scripts and aggregate data used for the figures in *Integrated Multimodal Modeling of Alzheimer's Disease Staging and Progression* (NetMAHIB), plus `regenerate_v2_figures.py` which exports the v2 vector PDF and EPS figures (`Fig2`--`Fig13`). Note that individual participant-level files and `.cbm` weights reside in `experiments/_private` (excluded here per ADNI data-use rules).
+
+| Paper Figure | Description | Source Script Folder | Primary Data Sources | Regeneration Status |
+|---|---|---|---|---|
+| **Fig. 1** | Digital twin workflow schematic | `Fig01_architecture/make_fig.py` *(simplified placeholder only)* | Pre-rendered `Fig1.png` (`2720 x 1320`) | Left unchanged (original editable diagram source missing; listed in `NEEDS_AUTHOR_INPUT.md`) |
+| **Fig. 2** | Cohort assembly and partitions | `Fig02_cohort_flow/make_fig.py` | `unified_visits_final.parquet`, `split_manifest.csv`, `phase_split_accounting.csv` | Regenerated (`Fig2.pdf`, `Fig2.eps`) with Note box removed & `ORIGPROT` replaced |
+| **Fig. 3** | Availability of clinical measures | `Fig04_missingness/make_fig.py` | `Fig04_missingness/data/fig4_data.csv` (from curated E00f cohort) | Regenerated (`Fig3.pdf`, `Fig3.eps`) |
+| **Fig. 4** | Confusion matrices & reliability | `Fig06_confusion_calibration/make_fig.py` | `unified_visits_final.parquet`, `e00f_weights/stager_tier_specific_*.cbm`, `numbers_final.json` | Regenerated (`Fig4.pdf`, `Fig4.eps`) |
+| **Fig. 5** | Global & directional TreeSHAP attributions | `Fig07_shap/make_fig.py` | `treeshap_modality_comparison_e00e_vs_e00f.csv`, `stager_tier_specific_T4_e00f.cbm`, `unified_visits_final.parquet` | Regenerated (`Fig5.pdf`, `Fig5.eps`) with light-to-dark colormap & pale missing markers |
+| **Fig. 6** | Multi-horizon forecasting MAE | `Fig08_forecasting_mae/make_fig.py` | `model_b_regression_final.csv`, `paired_contrasts_holm_final.csv` | Regenerated (`Fig6.pdf`, `Fig6.eps`) |
+| **Fig. 7** | 12m MMSE error & conformal coverage | `Fig09_forecast_quality/make_fig.py` | `test_predictions_final.parquet`, `val_predictions_final.parquet`, `conformal_coverage_final.csv` | Regenerated (`Fig7.pdf`, `Fig7.eps`) without in-figure shrinkage note |
+| **Fig. 8** | Primary MCI-to-AD conversion | `Fig10_conversion/make_fig.py` | `conversion_predictions_final.parquet`, `conversion_metrics_final.csv`, `conversion_quintiles_final.csv` | Regenerated (`Fig8.pdf`, `Fig8.eps`) with non-overlapping Panel c legend |
+| **Fig. 9** | Sequence vs tabular benchmark | `Fig12_sequence/make_fig.py` | `numbers_final.json` | Regenerated (`Fig9.pdf`, `Fig9.eps`) without panel titles |
+| **Fig. 10** | Diagnostic state-transition network | `Fig13_transition/make_fig.py` | `n1_transition_matrices.csv`, `n1_summary_metrics.csv` | Renamed from `Fig11`; regenerated (`Fig10.pdf`, `Fig10.eps`) without panel titles/footnote |
+| **Fig. 11** | Feature-interaction network (T4) | `Fig14_interaction_network/make_fig.py` | `n2_interaction_matrix.csv`, `n2_node_metrics.csv`, `n2_interaction_edges_top30.csv`, `n2_summary_metrics.json` | Renamed from `Fig12`; regenerated (`Fig11.pdf`, `Fig11.eps`) with distinct community shapes & stats text moved to caption |
+| **Fig. 12** | Enrollment-cohort confirmation | `Fig15_confirmation/make_fig.py` | `e09_staging.csv`, `e09_confirmation_holm_m8.csv`, `phase_distribution_shift.csv`, `e09_replication_summary.csv`, `model_a_tiers_final.csv`, `paired_contrasts_holm_final.csv` | Renamed from `Fig13`; regenerated (`Fig12.pdf`, `Fig12.eps`) without panel titles & widened Panel b left margin |
+| **Fig. 13** | 47 paired contrasts forest plot (Appendix C) | `Fig11_forest_holm/make_fig.py` | `paired_contrasts_holm_final.csv`, `numbers_final.json` | Renamed from `Fig10`/C1; regenerated (`Fig13.pdf`, `Fig13.eps`) constrained <=174 x 234 mm, filled vs hollow markers, MRI/CSF (T4) labels |

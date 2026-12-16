@@ -30,12 +30,12 @@ MAIN_SPECS = [
     ("Fig 15", "Fig15_confirmation", "Fig15.pdf", "07_phase_evaluation/results/ & 06_paper_tables_and_audit/results/"),
 ]
 
-SUPP_SPECS = [
-    ("Fig S1", "ESM_S1_history", "FigS1.pdf", "06_paper_tables_and_audit/results/model_b_subgroups_history_final.csv"),
-    ("Fig S2", "ESM_S2_scenario", "FigS2.pdf", "E00f Model B MCI medians + non-causal priors [0.85, 1.35]"),
-    ("Fig S3", "ESM_S3_local_shap", "FigS3.pdf", "T4 local TreeSHAP on representative test MCI/AD profiles"),
-    ("Fig S4", "ESM_S4_lomo", "FigS4.pdf", "T4 LOMO inference Delta P(AD) across complete MCI/AD test visits"),
-]
+# SUPP_SPECS = [
+#     ("Fig S1", "ESM_S1_history", "FigS1.pdf", "06_paper_tables_and_audit/results/model_b_subgroups_history_final.csv"),
+#     ("Fig S2", "ESM_S2_scenario", "FigS2.pdf", "E00f Model B MCI medians + non-causal priors [0.85, 1.35]"),
+#     ("Fig S3", "ESM_S3_local_shap", "FigS3.pdf", "T4 local TreeSHAP on representative test MCI/AD profiles"),
+#     ("Fig S4", "ESM_S4_lomo", "FigS4.pdf", "T4 LOMO inference Delta P(AD) across complete MCI/AD test visits"),
+# ]
 
 
 def run_script(script_path: Path):

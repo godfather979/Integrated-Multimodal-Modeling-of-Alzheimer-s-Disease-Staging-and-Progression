@@ -1,0 +1,4 @@
+contrast,n_visits,n_subjects,is_descriptive_lt100_subj,base_f1,plus_mod_f1,delta_macro_f1,ci_lo,ci_hi,p_perm
+CSF (T3 vs T2b) [ABETA non-null],1671,687,False,0.8954,0.8833,-0.0121,-0.0229,-0.002,0.0221
+MRI (T4 vs T2b) [mri_obs==1],6911,1419,False,0.7953,0.8288,0.0335,0.0235,0.0429,0.0001
+APOE (T1 vs T1_noAPOE) [all visits],10178,1440,False,0.2496,0.3492,0.0996,0.0762,0.123,0.0001

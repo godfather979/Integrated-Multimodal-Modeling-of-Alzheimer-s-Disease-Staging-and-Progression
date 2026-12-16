@@ -1,0 +1,24 @@
+panel,item,pct,n,ci
+a,Demographics (age/sex/edu),0.0,21055,
+a,APOE genotype (corrected),1.6,21055,
+a,CDR Global,24.9,21055,
+a,MMSE,26.28,21055,
+a,FAQ,39.29,21055,
+a,ADAS-Cog 11,41.01,21055,
+a,Structural MRI (<=180 d),34.79,21055,
+a,MoCA,75.5,21055,
+a,CSF biomarkers (ABETA),83.94,21055,
+b,CDR + MMSE + MRI,40.65,8558,
+b,CDR + MMSE,16.15,3400,
+b,CDR + MMSE + MRI + CSF,15.53,3270,
+b,None of the 4,15.52,3268,
+b,MRI,8.44,1777,
+b,CDR,2.21,465,
+b,CDR + MMSE + CSF,0.46,97,
+b,MMSE,0.44,92,
+c,CN_MRI,59.06,8650,"[57.75, 60.40]"
+c,CN_CSF,12.81,8650,"[11.82, 13.78]"
+c,MCI_MRI,68.84,10240,"[67.81, 69.94]"
+c,MCI_CSF,17.33,10240,"[16.42, 18.32]"
+c,AD_MRI,72.66,2165,"[70.35, 75.01]"
+c,AD_CSF,23.05,2165,"[20.80, 25.32]"

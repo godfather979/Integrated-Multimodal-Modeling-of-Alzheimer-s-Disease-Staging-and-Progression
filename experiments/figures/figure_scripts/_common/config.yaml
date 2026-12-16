@@ -1,0 +1,26 @@
+# Shared configuration for NetMAHIB experiments (E00+)
+seed: 42
+n_bootstrap: 1000
+n_permutations: 10000
+split_ratios:
+  train: 0.70
+  val: 0.15
+  test: 0.15
+
+paths:
+  repo_root: "D:\\family\\MiniProject\\Allele Prediction"
+  paper_dir: "D:\\family\\MiniProject\\Allele Prediction\\NetMAHIB_Paper\\paper"
+  parquet_v1: "D:\\family\\MiniProject\\Allele Prediction\\server\\data\\unified_visits.parquet"
+  parquet_v2: "D:\\family\\MiniProject\\Allele Prediction\\data\\derived\\unified_visits_v2.parquet"
+  splits_json: "D:\\family\\MiniProject\\Allele Prediction\\server\\data\\splits.json"
+  adni_merge_csv: "D:\\family\\MiniProject\\Allele Prediction\\server\\data\\ADNIMERGE_13Aug2025.csv"
+  vitals_csv: "D:\\family\\MiniProject\\Allele Prediction\\server\\data\\All_Subjects_VITALS_30Dec2025.csv"
+  shortened_val_csv: "D:\\family\\MiniProject\\Allele Prediction\\server\\data\\shortened_result-val.csv"
+  weights_dir: "D:\\family\\MiniProject\\Allele Prediction\\server\\ml\\twin\\weights"
+  split_manifest_private: "D:\\family\\MiniProject\\Allele Prediction\\NetMAHIB_Paper\\experiments\\_private\\split_manifest.csv"
+  data_hashes_file: "D:\\family\\MiniProject\\Allele Prediction\\NetMAHIB_Paper\\experiments\\_common\\data_hashes.txt"
+
+horizons_months: [6, 12, 24]
+horizon_tolerance_months: 3.0
+mri_join_tolerance_days: 180
+n_ece_bins: 10

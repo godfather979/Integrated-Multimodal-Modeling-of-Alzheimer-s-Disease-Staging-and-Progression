@@ -1,0 +1,19 @@
+edge,count_in_top10_out_of_5,in_primary_seed42_top10
+CDGLOBAL -- CDRSB,5,True
+CDGLOBAL -- FAQTOTAL,5,True
+CDGLOBAL -- MMSE,5,True
+CDGLOBAL -- apoe4_count,5,True
+CDRSB -- MMSE,5,True
+FAQTOTAL -- MMSE,5,True
+CDRSB -- FAQTOTAL,4,True
+MMSE -- apoe4_count,4,True
+CDGLOBAL -- TOTSCORE,2,True
+MMSE -- entry_age,2,False
+CDGLOBAL -- Left.Amygdala_norm,1,False
+CDGLOBAL -- entry_age,1,False
+CDGLOBAL -- hippo_combined_norm,1,False
+CDGLOBAL -- rh_precuneus_thickness_combat,1,False
+CDGLOBAL -- whole_brain_norm,1,False
+CDRSB -- TOTSCORE,1,False
+MMSE -- TOTSCORE,1,True
+MMSE -- whole_brain_norm,1,False
